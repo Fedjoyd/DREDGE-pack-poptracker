@@ -1292,15 +1292,18 @@
                     },
                     {
                         "name": "Grotesque Mackerel",
-                        "ref": "Fish/Grotesque Mackerel/"
+                        "access_rules": [],
+                        "visibility_rules": [ "^$AberrationsRandomized" ]
                     },
                     {
                         "name": "Lumpy Mackerel",
-                        "ref": "Fish/Lumpy Mackerel/"
+                        "access_rules": [],
+                        "visibility_rules": [ "^$AberrationsRandomized" ]
                     },
                     {
                         "name": "Many-Eyed Mackerel",
-                        "ref": "Fish/Many-Eyed Mackerel/"
+                        "access_rules": [],
+                        "visibility_rules": [ "^$AberrationsRandomized" ]
                     }
                 ],
                 "map_locations": [
@@ -4246,28 +4249,6 @@
                 ]
             },
             {
-                "name": "Grotesque Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Gulf Flounder",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -5203,28 +5184,6 @@
                 ]
             },
             {
-                "name": "Lumpy Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Mahi Mahi",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -5281,28 +5240,6 @@
             },
             {
                 "name": "Malignant Pincer",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Many-Eyed Mackerel",
                 "overlay_background": "#000000",
                 "visibility_rules": [
                     "^$AberrationsRandomized"

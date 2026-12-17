@@ -109,15 +109,15 @@
                     },
                     {
                         "name": "Fish - Grotesque Mackerel",
-                        "ref": "Fish/Grotesque Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Grotesque Mackerel"
                     },
                     {
                         "name": "Fish - Lumpy Mackerel",
-                        "ref": "Fish/Lumpy Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Lumpy Mackerel"
                     },
                     {
                         "name": "Fish - Many-Eyed Mackerel",
-                        "ref": "Fish/Many-Eyed Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Many-Eyed Mackerel"
                     },
                     {
                         "name": "Fish - Cod",
@@ -1916,7 +1916,7 @@
                     },
                     {
                         "name": "Fish - Grotesque Mackerel",
-                        "ref": "Fish/Grotesque Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Grotesque Mackerel"
                     },
                     {
                         "name": "Fish - Gulf Flounder",
@@ -1984,7 +1984,7 @@
                     },
                     {
                         "name": "Fish - Lumpy Mackerel",
-                        "ref": "Fish/Lumpy Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Lumpy Mackerel"
                     },
                     {
                         "name": "Fish - Mahi Mahi",
@@ -1992,7 +1992,7 @@
                     },
                     {
                         "name": "Fish - Many-Eyed Mackerel",
-                        "ref": "Fish/Many-Eyed Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Many-Eyed Mackerel"
                     },
                     {
                         "name": "Fish - Medusa Octopus",
