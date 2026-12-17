@@ -48,11 +48,27 @@
                     },
                     {
                         "name": "Dredge - Lumber 1",
-                        "ref": "The Marrows/Lumber 1(I-6)/"
+                        "ref": "The Marrows/Lumber 1(L-10)/"
                     },
                     {
                         "name": "Dredge - Lumber 2",
                         "ref": "The Marrows/Lumber 2(K-8)/"
+                    },
+                    {
+                        "name": "Dredge - Lumber 2",
+                        "ref": "The Marrows/Lumber 2(K-10)/"
+                    },
+                    {
+                        "name": "Dredge - Scrap 1",
+                        "ref": "The Marrows/Scrap 1(K-10)/"
+                    },
+                    {
+                        "name": "Dredge - Goblet",
+                        "ref": "The Marrows/Goblet(K-10)/"
+                    },
+                    {
+                        "name": "Dredge - Cloth 1",
+                        "ref": "The Marrows/Cloth 1(K-10)/"
                     },
                     {
                         "name": "Dredge - Ornate Key",
@@ -79,10 +95,6 @@
                         "ref": "The Marrows/Cloth 2(L-8)/"
                     },
                     {
-                        "name": "Dredge - Silver Trinket",
-                        "ref": "The Marrows/Silver Trinket(I-6)/"
-                    },
-                    {
                         "name": "Dredge - Scrap 1",
                         "ref": "The Marrows/Scrap 1(L-8)/"
                     },
@@ -91,16 +103,35 @@
                         "ref": "The Marrows/Lumber 3(K-8)/"
                     },
                     {
-                        "name": "Dredge - Scrap 2",
-                        "ref": "The Marrows/Scrap 2(I-6)/"
-                    },
-                    {
                         "name": "Dredge - Scrap 3",
                         "ref": "The Marrows/Scrap 3(J-9)/"
                     },
                     {
                         "name": "Dredge - Metal 1",
                         "ref": "The Marrows/Metal 1(J-8)/"
+                    },
+                    
+                    {
+                        "name": "Cod Shrine",
+                        "ref": "The Marrows/Cod Shrine(J-9)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "The Marrows/Message in a Bottle 1(K-9)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "The Marrows/Message in a Bottle 2(K-7)/"
+                    },
+
+                    {
+                        "name": "Shore Cache - 1",
+                        "ref": "The Marrows/Shore Cache 1(J-8)/"
+                    },
+                    {
+                        "name": "Shore Cache - 2",
+                        "ref": "The Marrows/Shore Cache 2(L-10)/"
                     },
 
                     {
@@ -392,6 +423,29 @@
                         "name": "Dredge - Flag 1",
                         "ref": "Gale Cliffs/Flag 1(N-2)/"
                     },
+                    
+                    {
+                        "name": "Crab Shrine",
+                        "ref": "Gale Cliffs/Crab Shrine(P-3)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Gale Cliffs/Message in a Bottle 1(N-3)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Gale Cliffs/Message in a Bottle 2(N-4)/"
+                    },
+                    
+                    {
+                        "name": "Shore Cache",
+                        "ref": "Gale Cliffs/Shore Cache 1(P-3)/"
+                    },
+                    {
+                        "name": "Old Mayors Camp",
+                        "ref": "Gale Cliffs/Old Mayors Camp(O-2)/"
+                    },
 
                     {
                         "name": "Fish - Oceanic Perch",
@@ -646,6 +700,42 @@
                         "name": "Dredge - Flag 1",
                         "ref": "Stellar Basin/Flag 1(G-2)/"
                     },
+                    
+                    {
+                        "name": "Shark Shrine",
+                        "ref": "Stellar Basin/Shark Shrine(H-2)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Stellar Basin/Message in a Bottle 1(E-5)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Stellar Basin/Message in a Bottle 2(G-4)/"
+                    },
+
+                    {
+                        "name": "Shore Cache - 1",
+                        "ref": "Stellar Basin/Shore Cache 1(G-4)/"
+                    },
+                    {
+                        "name": "Shore Cache - 2",
+                        "ref": "Stellar Basin/Shore Cache 2(I-4)/"
+                    },
+                    {
+                        "name": "Shore Cache - 3",
+                        "ref": "Stellar Basin/Shore Cache 3(D-3)/"
+                    },
+                    {
+                        "name": "Shore Cache - 4",
+                        "ref": "Stellar Basin/Shore Cache 4(C-3)/"
+                    },
+                    
+                    {
+                        "name": "Old Laboratory",
+                        "ref": "Stellar Basin/Old Laboratory(G-4)/"
+                    },
 
                     {
                         "name": "Fish - Aurora Jellyfish",
@@ -857,14 +947,6 @@
                         "ref": "Twisted Strand/Mortar 2(G-13)/"
                     },
                     {
-                        "name": "Dredge - Dog Tag 1",
-                        "ref": "Twisted Strand/Dog Tag 1(H-13)/"
-                    },
-                    {
-                        "name": "Dredge - Lumber 1",
-                        "ref": "Twisted Strand/Lumber 1(H-14)/"
-                    },
-                    {
                         "name": "Dredge - Lumber 2",
                         "ref": "Twisted Strand/Lumber 2(E-15)/"
                     },
@@ -911,6 +993,29 @@
                     {
                         "name": "Dredge - Ring 1",
                         "ref": "Twisted Strand/Ring 1(E-12)/"
+                    },
+                    
+                    {
+                        "name": "Aberration Shrine",
+                        "ref": "Twisted Strand/Aberration Shrine(D-13)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Twisted Strand/Message in a Bottle 1(F-13)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Twisted Strand/Message in a Bottle 2(F-13)/"
+                    },
+                    
+                    {
+                        "name": "Shore Cache - 1",
+                        "ref": "Twisted Strand/Shore Cache 1(E-14)/"
+                    },
+                    {
+                        "name": "Shore Cache - 2",
+                        "ref": "Twisted Strand/Shore Cache 2(D-12)/"
                     },
 
                     {
@@ -1172,6 +1277,28 @@
                     },
 
                     {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Devils Spine/Message in a Bottle 1(N-14)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Devils Spine/Message in a Bottle 2(P-12)/"
+                    },
+
+                    {
+                        "name": "Shrine - 1",
+                        "ref": "Devils Spine/Shrine 1(P-13)/"
+                    },
+                    {
+                        "name": "Shrine - 2",
+                        "ref": "Devils Spine/Shrine 2(P-14)/"
+                    },
+                    {
+                        "name": "Shrine - 3",
+                        "ref": "Devils Spine/Shrine 3(O-14)/"
+                    },
+
+                    {
                         "name": "Fish - Armored Searobin",
                         "ref": "Fish/Armored Searobin/"
                     },
@@ -1378,6 +1505,11 @@
                     {
                         "name": "Dredge - Teleport Anchor",
                         "ref": "Pale Reach/Teleport Anchor(G--7)/"
+                    },
+                    
+                    {
+                        "name": "Shrine",
+                        "ref": "Pale Reach/Shrine(K--4)/"
                     },
 
                     {
