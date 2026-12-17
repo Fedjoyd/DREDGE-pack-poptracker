@@ -2764,7 +2764,7 @@
     {
         "name": "galecliffsfishinglicense",
         "type": "toggle",
-        "img": "images/items/galecliffsfishinglicense.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "galecliffsfishinglicense"
@@ -2772,7 +2772,7 @@
     {
         "name": "stellarbasinfishinglicense",
         "type": "toggle",
-        "img": "images/items/stellarbasinfishinglicense.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "stellarbasinfishinglicense"
@@ -2780,7 +2780,7 @@
     {
         "name": "twistedstrandfishinglicense",
         "type": "toggle",
-        "img": "images/items/twistedstrandfishinglicense.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "twistedstrandfishinglicense"
@@ -2788,7 +2788,7 @@
     {
         "name": "devilsspinefishinglicense",
         "type": "toggle",
-        "img": "images/items/devilsspinefishinglicense.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "devilsspinefishinglicense"
@@ -2796,7 +2796,7 @@
     {
         "name": "openoceanfishinglicense",
         "type": "toggle",
-        "img": "images/items/openoceanfishinglicense.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "openoceanfishinglicense"
@@ -2804,7 +2804,7 @@
     {
         "name": "palereachfishinglicense",
         "type": "toggle",
-        "img": "images/items/palereachfishinglicense.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "palereachfishinglicense"
@@ -2813,7 +2813,7 @@
     {
         "name": "thewindwardlitany",
         "type": "toggle",
-        "img": "images/items/thewindwardlitany.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "thewindwardlitany"
@@ -2821,7 +2821,7 @@
     {
         "name": "theastraltestament",
         "type": "toggle",
-        "img": "images/items/theastraltestament.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "theastraltestament"
@@ -2829,7 +2829,7 @@
     {
         "name": "themangrovecanticle",
         "type": "toggle",
-        "img": "images/items/themangrovecanticle.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "themangrovecanticle"
@@ -2837,7 +2837,7 @@
     {
         "name": "thecindergospel",
         "type": "toggle",
-        "img": "images/items/thecindergospel.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "thecindergospel"
@@ -2845,7 +2845,7 @@
     {
         "name": "thepelagicpsalm",
         "type": "toggle",
-        "img": "images/items/thepelagicpsalm.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "thepelagicpsalm"
@@ -2853,7 +2853,7 @@
     {
         "name": "therimeboundchronicle",
         "type": "toggle",
-        "img": "images/items/therimeboundchronicle.png",
+        "img": "images/items/scroll.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "therimeboundchronicle"
