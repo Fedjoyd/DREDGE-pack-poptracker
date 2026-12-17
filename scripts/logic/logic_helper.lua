@@ -82,7 +82,8 @@ function HAS(item, amount, amountInLogic)
         return ACCESS_NONE
     else
         if count >= amount then
-            return ACCESS_SEQUENCEBREAK
+            return ACCESS_NORMAL
+            --return ACCESS_SEQUENCEBREAK
         end
         return ACCESS_NONE
     end

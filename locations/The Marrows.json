@@ -292,6 +292,102 @@
                         "y": 221
                     }
                 ]
+            },
+
+            {
+                "name": "Cod Shrine(J-9)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "The Marrows",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Message in a Bottle 1(K-9)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "The Marrows",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Message in a Bottle 2(K-7)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "The Marrows",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Shore Cache 1(J-8)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "The Marrows",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Shore Cache 2(L-10)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "The Marrows",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
             }
         ]
     }

@@ -268,7 +268,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -534,7 +534,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessStellarBasin"
                 ],
                 "sections": [
                     {
@@ -820,7 +820,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessTwistedStrand"
                 ],
                 "sections": [
                     {
@@ -1026,7 +1026,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessDevilsSpine"
                 ],
                 "sections": [
                     {
@@ -1283,7 +1283,7 @@
                     "$PaleReachDLC"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach"
                 ],
                 "sections": [
                     {
@@ -1530,45 +1530,6 @@
                         "y": 1300,
                         "size": 70,
                         "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Quest",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Quest - Ornate Key",
-                        "ref": "Quest/Ornate Key/"
-                    },
-                    {
-                        "name": "Quest - Rusted Music Box",
-                        "ref": "Quest/Rusted Music Box/"
-                    },
-                    {
-                        "name": "Quest - Jewel Encrusted Band",
-                        "ref": "Quest/Jewel Encrusted Band/"
-                    },
-                    {
-                        "name": "Quest - Shimmering Necklace",
-                        "ref": "Quest/Shimmering Necklace/"
-                    },
-                    {
-                        "name": "Quest - Antique Pocket Watch",
-                        "ref": "Quest/Antique Pocket Watch/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 708,
-                        "y": 585,
-                        "size": 30
                     }
                 ]
             },
@@ -2534,92 +2495,6 @@
                 ]
             },
             {
-                "name": "Research",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Flexible Fishing Pole Researched",
-                        "ref": "Research/Flexible Fishing Pole Researched/"
-                    },
-                    {
-                        "name": "Heat-Resistant Line Researched",
-                        "ref": "Research/Heat-Resistant Line Researched/"
-                    },
-                    {
-                        "name": "Anti-Tangle Line Researched",
-                        "ref": "Research/Anti-Tangle Line Researched/"
-                    },
-                    {
-                        "name": "Versatile Rod Researched",
-                        "ref": "Research/Versatile Rod Researched/"
-                    },
-                    {
-                        "name": "Hydraulic Rod Researched",
-                        "ref": "Research/Hydraulic Rod Researched/"
-                    },
-                    {
-                        "name": "Bottomless Lines Researched",
-                        "ref": "Research/Bottomless Lines Researched/"
-                    },
-                    {
-                        "name": "Improved Outboard Engine Researched",
-                        "ref": "Research/Improved Outboard Engine Researched/"
-                    },
-                    {
-                        "name": "Twin Prop Engine Researched",
-                        "ref": "Research/Twin Prop Engine Researched/"
-                    },
-                    {
-                        "name": "Refined Outboard Engine Researched",
-                        "ref": "Research/Refined Outboard Engine Researched/"
-                    },
-                    {
-                        "name": "Twin Jet Drive Engine Researched",
-                        "ref": "Research/Twin Jet Drive Engine Researched/"
-                    },
-                    {
-                        "name": "Efficient Crab Pot Researched",
-                        "ref": "Research/Efficient Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Hardy Crab Pot Researched",
-                        "ref": "Research/Hardy Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Large Crab Pot Researched",
-                        "ref": "Research/Large Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Complex Crab Pot Researched",
-                        "ref": "Research/Complex Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Massive Crab Pot Researched",
-                        "ref": "Research/Massive Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Improved Trawl Net Researched",
-                        "ref": "Research/Improved Trawl Net Researched/"
-                    },
-                    {
-                        "name": "Large Trawl Net Researched",
-                        "ref": "Research/Large Trawl Net Researched/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "NONE",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Tool",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
@@ -2727,66 +2602,6 @@
                     {
                         "name": "Heavy-Duty Trawl Net",
                         "ref": "Tool/Heavy-Duty Trawl Net/"
-                    },
-                    {
-                        "name": "Sampling Device",
-                        "ref": "Tool/Sampling Device/"
-                    },
-                    {
-                        "name": "Simple Skimmer",
-                        "ref": "Tool/Simple Skimmer/"
-                    },
-                    {
-                        "name": "Weighted Line",
-                        "ref": "Tool/Weighted Line/"
-                    },
-                    {
-                        "name": "Barbed Ice Rod",
-                        "ref": "Tool/Barbed Ice Rod/"
-                    },
-                    {
-                        "name": "Glacial Lance",
-                        "ref": "Tool/Glacial Lance/"
-                    },
-                    {
-                        "name": "Infused Rod",
-                        "ref": "Tool/Infused Rod/"
-                    },
-                    {
-                        "name": "Infused Winch",
-                        "ref": "Tool/Infused Winch/"
-                    },
-                    {
-                        "name": "Infused Hoist",
-                        "ref": "Tool/Infused Hoist/"
-                    },
-                    {
-                        "name": "Infused Coiling Rod",
-                        "ref": "Tool/Infused Coiling Rod/"
-                    },
-                    {
-                        "name": "Infused Fireproof Rod",
-                        "ref": "Tool/Infused Fireproof Rod/"
-                    },
-                    {
-                        "name": "Sinew Spindle",
-                        "ref": "Tool/Sinew Spindle/"
-                    },
-                    {
-                        "name": "Viscera Crane",
-                        "ref": "Tool/Viscera Crane/"
-                    },
-                    {
-                        "name": "Tendon Rod",
-                        "ref": "Tool/Tendon Rod/"
-                    },
-                    {
-                        "name": "Encrusted Talisman",
-                        "ref": "Tool/Encrusted Talisman/"
-                    },
-                    {
-                        "name": "Basic Fishing Pole",
-                        "ref": "Tool/Basic Fishing Pole/"
                     }
                 ],
                 "map_locations": [

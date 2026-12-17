@@ -24,11 +24,11 @@
                                 "ornatekey",
                                 "shimmeringnecklace",
                                 "rustedmusicbox",
-                                "packedexplosives",
-                                "icebreakerplowhalf1",
-                                "icebreakerbracing",
-                                "icebreakerplowhalf2",
-                                "icebreaker"
+                                "aurousanchor",
+                                "progressiveaberrationchance",
+                                "guaranteedaberrations",
+                                "dogtags",
+                                "iceaxe"
                             ],
                             [
                                 "encrustedtalisman",
@@ -44,6 +44,10 @@
                             ],
                             [
                                 "iceshaper",
+                                "icebreaker",
+                                "icebreakerplowhalf1",
+                                "icebreakerbracing",
+                                "icebreakerplowhalf2",
                                 "oarfish",
                                 "gulpereel",
                                 "goliathtigerfish",
@@ -83,43 +87,47 @@
                             [
                                 "jewelencrustedband",
                                 "mouthofthedeep",
-                                "oarfish"
+                                "icebreaker"
                             ],
                             [
                                 "ornatekey",
                                 "radianttrawlnet",
-                                "gulpereel"
+                                "icebreakerplowhalf1"
                             ],
                             [
                                 "shimmeringnecklace",
                                 "sinewspindle",
-                                "goliathtigerfish"
+                                "icebreakerbracing"
                             ],
                             [
                                 "rustedmusicbox",
                                 "tendonrod",
+                                "icebreakerplowhalf2"
+                            ],
+                            [
+                                "aurousanchor",
+                                "visceracrane",
+                                "oarfish"
+                            ],
+                            [
+                                "progressiveaberrationchance",
+                                "mixedbait",
+                                "gulpereel"
+                            ],
+                            [
+                                "guaranteedaberrations",
+                                "insta-crabbait",
+                                "goliathtigerfish"
+                            ],
+                            [
+                                "dogtags",
+                                "aberratedbait",
                                 "coelacanth"
                             ],
                             [
-                                "packedexplosives",
-                                "visceracrane",
+                                "iceaxe",
+                                "exoticbait",
                                 "sleepershark"
-                            ],
-                            [
-                                "icebreakerplowhalf1",
-                                "mixedbait"
-                            ],
-                            [
-                                "icebreakerbracing",
-                                "insta-crabbait"
-                            ],
-                            [
-                                "icebreakerplowhalf2",
-                                "aberratedbait"
-                            ],
-                            [
-                                "icebreaker",
-                                "exoticbait"
                             ]
                         ]
                     }

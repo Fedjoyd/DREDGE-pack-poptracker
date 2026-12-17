@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/utils/flaque-O.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "^$CanAccessDevilsSpine"
         ],
         "children": [
             {
@@ -504,6 +504,102 @@
             },
             {
                 "name": "Flag 1(P-14)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Devils Spine",
+                        "x": 614,
+                        "y": 101
+                    }
+                ]
+            },
+
+            {
+                "name": "Message in a Bottle 1(N-14)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Devils Spine",
+                        "x": 614,
+                        "y": 101
+                    }
+                ]
+            },
+            {
+                "name": "Message in a Bottle 2(P-12)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Devils Spine",
+                        "x": 614,
+                        "y": 101
+                    }
+                ]
+            },
+            {
+                "name": "Shrine 1(P-13)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Devils Spine",
+                        "x": 614,
+                        "y": 101
+                    }
+                ]
+            },
+            {
+                "name": "Shrine 2(P-14)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Devils Spine",
+                        "x": 614,
+                        "y": 101
+                    }
+                ]
+            },
+            {
+                "name": "Shrine 3(O-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "

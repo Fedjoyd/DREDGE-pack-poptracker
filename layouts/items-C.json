@@ -1,0 +1,102 @@
+{
+    "shared_item_C_grid_horizontal": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 50,
+                        "item_width": 50,
+                        "rows": [
+                            [
+                                "galecliffsfishinglicense",
+                                "stellarbasinfishinglicense",
+                                "twistedstrandfishinglicense",
+                                "devilsspinefishinglicense",
+                                "openoceanfishinglicense",
+                                "palereachfishinglicense"
+                            ],
+                            [
+                                "thewindwardlitany",
+                                "theastraltestament",
+                                "themangrovecanticle",
+                                "thecindergospel",
+                                "thepelagicpsalm",
+                                "therimeboundchronicle"
+                            ],
+                            [
+                                "haste",
+                                "manifest",
+                                "banish",
+                                "atrophy"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "shared_item_C_grid_vertical": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 50,
+                        "item_width": 50,
+                        "rows": [
+                            [
+                                "galecliffsfishinglicense",
+                                "thewindwardlitany"
+                            ],
+                            [
+                                "stellarbasinfishinglicense",
+                                "theastraltestament",
+                                "haste"
+                            ],
+                            [
+                                "twistedstrandfishinglicense",
+                                "themangrovecanticle",
+                                "manifest"
+                            ],
+                            [
+                                "devilsspinefishinglicense",
+                                "thecindergospel",
+                                "banish"
+                            ],
+                            [
+                                "openoceanfishinglicense",
+                                "thepelagicpsalm",
+                                "atrophy"
+                            ],
+                            [
+                                "palereachfishinglicense",
+                                "therimeboundchronicle"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

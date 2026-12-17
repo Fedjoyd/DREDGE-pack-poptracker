@@ -40,5 +40,24 @@
         "location_size": 15,
         "location_border_thickness": 1,
         "img": "images/maps/pale_reach.jpg"
+    },
+
+    {
+        "name": "Pursuit Main",
+        "location_size": 30,
+        "location_border_thickness": 1,
+        "img": "images/maps/pursuit_MAIN.jpg"
+    },
+    {
+        "name": "Pursuit Pale Reach",
+        "location_size": 30,
+        "location_border_thickness": 1,
+        "img": "images/maps/pursuit_PALE_REACH.jpg"
+    },
+    {
+        "name": "Pursuit Iron Rig",
+        "location_size": 30,
+        "location_border_thickness": 1,
+        "img": "images/maps/pursuit_IRON_RIG.jpg"
     }
 ]

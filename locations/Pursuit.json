@@ -1,0 +1,619 @@
+[
+    {
+        "name": "Pursuit",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            " "
+        ],
+        "children": [
+            {
+                "name": "Fishmongers Gift",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 775,
+                        "y": 175
+                    }
+                ]
+            },
+            {
+                "name": "Shipwrights Gift",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 825,
+                        "y": 175
+                    }
+                ]
+            },
+            {
+                "name": "Little Marrow Traders Gift",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 875,
+                        "y": 175
+                    }
+                ]
+            },
+            {
+                "name": "Travelling Merchants Gift",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 925,
+                        "y": 175
+                    }
+                ]
+            },
+            {
+                "name": "Package Delivery",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 490,
+                        "y": 650
+                    }
+                ]
+            },
+            {
+                "name": "Craven Courier",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 1500,
+                        "y": 370
+                    }
+                ]
+            },
+            {
+                "name": "Figure in Blue",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 850,
+                        "y": 805
+                    }
+                ]
+            },
+            {
+                "name": "Figure in Gold",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 170,
+                        "y": 580
+                    }
+                ]
+            },
+            {
+                "name": "Figure in Purple",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 490,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Figure in Red",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 1200,
+                        "y": 340
+                    }
+                ]
+            },
+            {
+                "name": "Figure in White",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Pale Reach",
+                        "x": 1270,
+                        "y": 680
+                    }
+                ]
+            },
+            {
+                "name": "Research Assistant",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 190,
+                        "y": 820
+                    }
+                ]
+            },
+            {
+                "name": "A Place to Rest",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 490,
+                        "y": 480
+                    }
+                ]
+            },
+            {
+                "name": "Grotesque Fish",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 820,
+                        "y": 590
+                    }
+                ]
+            },
+            {
+                "name": "A Fresh Start",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 850,
+                        "y": 120
+                    }
+                ]
+            },
+            {
+                "name": "Castaway",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 480,
+                        "y": 290
+                    }
+                ]
+            },
+            {
+                "name": "Caught to Order",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 180,
+                        "y": 350
+                    }
+                ]
+            },
+            {
+                "name": "Lost Dog",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 520,
+                        "y": 835
+                    }
+                ]
+            },
+            {
+                "name": "Lost at Sea",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 1160,
+                        "y": 560
+                    }
+                ]
+            },
+            {
+                "name": "Recording Rarities",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Oarfish",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Gulper Eel",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Goliath Tigerfish",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Coelacanth",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 1190,
+                        "y": 760
+                    }
+                ]
+            },
+            {
+                "name": "The Bitter End",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Dog Tags",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 180,
+                        "y": 120
+                    }
+                ]
+            },
+            {
+                "name": "Flames of The Deep",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 1510,
+                        "y": 135
+                    }
+                ]
+            },
+            {
+                "name": "Stone Tablets",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Main",
+                        "x": 1200,
+                        "y": 135
+                    }
+                ]
+            },
+            {
+                "name": "The Pale Reach - Central Camp",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Log 1",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Log 2",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Log 3",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Pale Reach",
+                        "x": 850,
+                        "y": 440
+                    }
+                ]
+            },
+            {
+                "name": "The Pale Reach - Eastern Terminus",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Log 1",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Log 2",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Log 3",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Pale Reach",
+                        "x": 750,
+                        "y": 440
+                    }
+                ]
+            },
+            {
+                "name": "The Pale Reach - Western Bearing",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Log 1",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Log 2",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Log 3",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Pale Reach",
+                        "x": 950,
+                        "y": 440
+                    }
+                ]
+            },
+            {
+                "name": "Under The Ice",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Central Camp",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Eastern Terminus",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Western Bearing",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Southern Locus",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Pale Reach",
+                        "x": 850,
+                        "y": 500
+                    }
+                ]
+            },
+            {
+                "name": "Ice Shaper",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Pale Reach",
+                        "x": 410,
+                        "y": 675
+                    }
+                ]
+            },
+            {
+                "name": "Getting Power",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Rig Built",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Science Lab Built",
+                        "access_rules": []
+                    },
+                    {
+                        "name": "Generator Fuelled",
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Iron Rig",
+                        "x": 840,
+                        "y": 360
+                    }
+                ]
+            },
+            {
+                "name": "Drilling in the Deep - Factory",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pursuit Iron Rig",
+                        "x": 840,
+                        "y": 560
+                    }
+                ]
+            }
+        ]
+    }
+]

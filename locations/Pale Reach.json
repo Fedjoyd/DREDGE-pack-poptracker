@@ -8,7 +8,7 @@
             "$PaleReachDLC"
         ],
         "access_rules": [
-            " "
+            "^$CanAccessPaleReach"
         ],
         "children": [
             {
@@ -353,6 +353,26 @@
                     }
                 ]
             },
+            
+            {
+                "name": "Shrine(K--4)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Pale Reach",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
             {
                 "name": "Teleport Anchor(G--7)",
                 "overlay_background": "#000000",
@@ -367,8 +387,8 @@
                 "map_locations": [
                     {
                         "map": "NONE",
-                        "x": 10,
-                        "y": 10
+                        "x": 100,
+                        "y": 100
                     }
                 ]
             }

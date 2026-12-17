@@ -15,7 +15,7 @@
                     "$IronRigPhase2"
                 ],
                 "access_rules": [
-                    "^$InfusedAbyssalOrHadalRods"
+                    "^$InfusedAbyssalOrHadalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -306,7 +306,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$AbyssalRods"
+                    "^$AbyssalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -768,7 +768,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -790,7 +790,7 @@
                     "$IronRigPhase2, ^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$InfusedAbyssalOrHadalRods"
+                    "^$InfusedAbyssalOrHadalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -859,7 +859,7 @@
                 "name": "Black Sea Bass",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -1096,7 +1096,7 @@
                 "name": "Blackmouth Salmon",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -1399,7 +1399,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$ShallowRods"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -1991,7 +1991,7 @@
                     "$IronRigPhase2, ^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$InfusedOceanicRods"
+                    "^$InfusedOceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2223,7 +2223,7 @@
                 "name": "Conger Eel",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$ShallowRods"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2345,7 +2345,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2617,7 +2617,7 @@
                     "$IronRigPhase2, ^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2639,7 +2639,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2658,7 +2658,7 @@
                 "name": "Decorator Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2726,8 +2726,8 @@
                 "name": "Devil Ray",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
+                    "^$OceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$OceanicNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -2951,8 +2951,8 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$ShallowNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -3289,7 +3289,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -3528,8 +3528,8 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$ShallowNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -3847,7 +3847,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -4845,7 +4845,7 @@
                     "$IronRigPhase2"
                 ],
                 "access_rules": [
-                    "^$InfusedCoastalRods"
+                    "^$InfusedCoastalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -5484,7 +5484,7 @@
                     "$IronRigPhase2"
                 ],
                 "access_rules": [
-                    "^$InfusedOceanicRods"
+                    "^$InfusedOceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -5585,7 +5585,7 @@
                 "name": "Oarfish",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$AbyssalRods"
+                    "^$AbyssalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -5711,7 +5711,7 @@
                 "name": "Oceanic Perch",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -6479,7 +6479,7 @@
                 "name": "Rock Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -6774,7 +6774,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7076,7 +7076,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$ShallowRods"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7098,7 +7098,7 @@
                     "$IronRigPhase2, ^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$InfusedCoastalRods"
+                    "^$InfusedCoastalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7360,7 +7360,7 @@
                     "$IronRigPhase2"
                 ],
                 "access_rules": [
-                    "^$InfusedShallowRods"
+                    "^$InfusedShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7475,7 +7475,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7497,7 +7497,7 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$ShallowRods"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7650,8 +7650,8 @@
                 "name": "Stonefish",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$ShallowNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7707,8 +7707,8 @@
                 "name": "Sturgeon",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
+                    "^$OceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$OceanicNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -7977,7 +7977,7 @@
                 "name": "Tiger Mackerel",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -8146,8 +8146,8 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
+                    "^$OceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$OceanicNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -8169,7 +8169,7 @@
                     "$IronRigPhase2"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -8436,7 +8436,7 @@
                     "$IronRigPhase2, ^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$InfusedShallowRods"
+                    "^$InfusedShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -8716,8 +8716,8 @@
                     "^$AberrationsRandomized"
                 ],
                 "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
+                    "^$OceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
+                    "^$OceanicNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -8833,7 +8833,7 @@
                 "name": "Wreckfish",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$ShallowRods"
+                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {

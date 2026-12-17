@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/utils/flaque-O.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "^$CanAccessTwistedStrand"
         ],
         "children": [
             {
@@ -309,6 +309,102 @@
                         "map": "Twisted Strand",
                         "x": 374,
                         "y": 448
+                    }
+                ]
+            },
+
+            {
+                "name": "Aberration Shrine(D-13)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Twisted Strand",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Message in a Bottle 1(F-13)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Twisted Strand",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Message in a Bottle 2(F-13)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Twisted Strand",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Shore Cache 1(E-14)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Twisted Strand",
+                        "x": 100,
+                        "y": 100
+                    }
+                ]
+            },
+            {
+                "name": "Shore Cache 2(D-12)",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "access_rules": []
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Twisted Strand",
+                        "x": 100,
+                        "y": 100
                     }
                 ]
             }

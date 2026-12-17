@@ -16,14 +16,14 @@
     {
         "name": "aberrations",
         "type": "toggle",
-        "img": "images/settings/aberrations.png",
+        "img": "images/settings/aberrations.jpg",
         "initial_active_state": true,
         "codes": "aberrations"
     },
     {
         "name": "useNets",
         "type": "toggle",
-        "img": "images/settings/nets.png",
+        "img": "images/settings/nets.jpg",
         "initial_active_state": true,
         "codes": "useNets"
     },
@@ -82,5 +82,19 @@
                 "name": "Phase 5 (Devils Spine)"
             }
         ]
+    },
+    {
+        "name": "useFishingLicenses",
+        "type": "toggle",
+        "img": "images/settings/licenses.jpg",
+        "initial_active_state": true,
+        "codes": "useFishingLicenses"
+    },
+    {
+        "name": "usePassageItems",
+        "type": "toggle",
+        "img": "images/settings/passage.jpg",
+        "initial_active_state": true,
+        "codes": "usePassageItems"
     }
 ]
