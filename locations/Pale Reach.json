@@ -367,8 +367,8 @@
                 "map_locations": [
                     {
                         "map": "Pale Reach",
-                        "x": 100,
-                        "y": 100
+                        "x": 765,
+                        "y": 443
                     }
                 ]
             },
@@ -385,9 +385,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "NONE",
-                        "x": 100,
-                        "y": 100
+                        "map": "Pale Reach",
+                        "x": 280,
+                        "y": 760
                     }
                 ]
             }

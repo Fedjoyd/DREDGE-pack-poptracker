@@ -42,8 +42,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 603,
+                        "y": 613,
+                        "size": 20
                     }
                 ]
             },
@@ -81,8 +82,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 601,
+                        "y": 603,
+                        "size": 20
                     }
                 ]
             },
@@ -100,8 +102,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 590,
+                        "y": 603,
+                        "size": 20
                     }
                 ]
             },
@@ -119,8 +122,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 550,
+                        "y": 181,
+                        "size": 20
                     }
                 ]
             },
@@ -138,8 +142,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 541,
+                        "y": 164,
+                        "size": 20
                     }
                 ]
             },
@@ -978,8 +983,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 782,
+                        "y": 666,
+                        "size": 20
                     }
                 ]
             },
@@ -997,8 +1003,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 841,
+                        "y": 601,
+                        "size": 20
                     }
                 ]
             },
@@ -1016,8 +1023,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 1008,
+                        "y": 619,
+                        "size": 20
                     }
                 ]
             },
@@ -1035,8 +1043,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 574,
+                        "y": 705,
+                        "size": 20
                     }
                 ]
             },
@@ -1054,8 +1063,9 @@
                 "map_locations": [
                     {
                         "map": "Overworld",
-                        "x": 100,
-                        "y": 100
+                        "x": 640,
+                        "y": 805,
+                        "size": 20
                     }
                 ]
             }

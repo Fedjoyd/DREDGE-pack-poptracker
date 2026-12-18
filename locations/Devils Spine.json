@@ -535,8 +535,8 @@
                 "map_locations": [
                     {
                         "map": "Devils Spine",
-                        "x": 614,
-                        "y": 101
+                        "x": 383,
+                        "y": 214
                     }
                 ]
             },
@@ -554,8 +554,8 @@
                 "map_locations": [
                     {
                         "map": "Devils Spine",
-                        "x": 614,
-                        "y": 101
+                        "x": 554,
+                        "y": 345
                     }
                 ]
             },
@@ -573,8 +573,8 @@
                 "map_locations": [
                     {
                         "map": "Devils Spine",
-                        "x": 614,
-                        "y": 101
+                        "x": 647,
+                        "y": 343
                     }
                 ]
             },
@@ -592,8 +592,8 @@
                 "map_locations": [
                     {
                         "map": "Devils Spine",
-                        "x": 614,
-                        "y": 101
+                        "x": 650,
+                        "y": 205
                     }
                 ]
             },
@@ -611,8 +611,8 @@
                 "map_locations": [
                     {
                         "map": "Devils Spine",
-                        "x": 614,
-                        "y": 101
+                        "x": 524,
+                        "y": 139
                     }
                 ]
             }

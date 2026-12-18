@@ -40,9 +40,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "map": "Overworld",
+                        "x": 786,
+                        "y": 384,
+                        "size": 20
                     }
                 ]
             },
@@ -78,9 +79,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "map": "Overworld",
+                        "x": 724,
+                        "y": 379,
+                        "size": 20
                     }
                 ]
             },
@@ -97,9 +99,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "map": "Overworld",
+                        "x": 734,
+                        "y": 363,
+                        "size": 20
                     }
                 ]
             },
@@ -116,9 +119,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "map": "Overworld",
+                        "x": 722,
+                        "y": 368,
+                        "size": 20
                     }
                 ]
             },
@@ -135,9 +139,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "map": "Overworld",
+                        "x": 709,
+                        "y": 373,
+                        "size": 20
                     }
                 ]
             },
@@ -345,8 +350,8 @@
                 "map_locations": [
                     {
                         "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "x": 423,
+                        "y": 87
                     }
                 ]
             },
@@ -364,8 +369,8 @@
                 "map_locations": [
                     {
                         "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "x": 518,
+                        "y": 115
                     }
                 ]
             },
@@ -383,8 +388,8 @@
                 "map_locations": [
                     {
                         "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "x": 595,
+                        "y": 262
                     }
                 ]
             },
@@ -402,8 +407,8 @@
                 "map_locations": [
                     {
                         "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "x": 379,
+                        "y": 142
                     }
                 ]
             },
@@ -420,9 +425,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "The Marrows",
-                        "x": 100,
-                        "y": 100
+                        "map": "Overworld",
+                        "x": 788,
+                        "y": 370,
+                        "size": 20
                     }
                 ]
             }

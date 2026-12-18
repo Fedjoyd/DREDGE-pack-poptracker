@@ -288,8 +288,8 @@
                 "map_locations": [
                     {
                         "map": "Twisted Strand",
-                        "x": 100,
-                        "y": 100
+                        "x": 244,
+                        "y": 316
                     }
                 ]
             },
@@ -307,8 +307,8 @@
                 "map_locations": [
                     {
                         "map": "Twisted Strand",
-                        "x": 100,
-                        "y": 100
+                        "x": 441,
+                        "y": 325
                     }
                 ]
             },
@@ -326,8 +326,8 @@
                 "map_locations": [
                     {
                         "map": "Twisted Strand",
-                        "x": 100,
-                        "y": 100
+                        "x": 526,
+                        "y": 247
                     }
                 ]
             },
@@ -345,8 +345,8 @@
                 "map_locations": [
                     {
                         "map": "Twisted Strand",
-                        "x": 100,
-                        "y": 100
+                        "x": 372,
+                        "y": 119
                     }
                 ]
             },
@@ -364,8 +364,8 @@
                 "map_locations": [
                     {
                         "map": "Twisted Strand",
-                        "x": 100,
-                        "y": 100
+                        "x": 237,
+                        "y": 372
                     }
                 ]
             }
