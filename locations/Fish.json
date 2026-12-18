@@ -23,7 +23,8 @@
                     },
                     {
                         "name": "Bifurcated Gar",
-                        "ref": "Fish/Bifurcated Gar/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -69,50 +70,6 @@
                 ]
             },
             {
-                "name": "All-Seeing Cod",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Anchovy King",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicNetsOnly, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Anchovy",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -124,7 +81,8 @@
                     },
                     {
                         "name": "Anchovy King",
-                        "ref": "Fish/Anchovy King/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -147,7 +105,8 @@
                     },
                     {
                         "name": "Bursting Anglerfish",
-                        "ref": "Fish/Bursting Anglerfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -216,28 +175,6 @@
                 ]
             },
             {
-                "name": "Anvilfish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase1, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedCoastalRods"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Arapaima",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -252,7 +189,8 @@
                     },
                     {
                         "name": "Broken Arapaima",
-                        "ref": "Fish/Broken Arapaima/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -300,28 +238,6 @@
                 ]
             },
             {
-                "name": "Archons Burden",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Armored Searobin",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -334,7 +250,8 @@
                     },
                     {
                         "name": "Ossified Searobin",
-                        "ref": "Fish/Ossified Searobin/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -448,11 +365,13 @@
                     },
                     {
                         "name": "Brood Squid",
-                        "ref": "Fish/Brood Squid/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Snag Squid",
-                        "ref": "Fish/Snag Squid/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -506,29 +425,6 @@
                 ]
             },
             {
-                "name": "Astral Icefish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach",
-                    "^$IceNets, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Aurora Jellyfish",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -540,51 +436,7 @@
                     },
                     {
                         "name": "Parhelion Jellyfish",
-                        "ref": "Fish/Parhelion Jellyfish/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Axial Matron",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase1, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedCoastalRods"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Barbed Eel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -608,11 +460,13 @@
                     },
                     {
                         "name": "Savage Barracuda",
-                        "ref": "Fish/Savage Barracuda/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Concertina Barracuda",
-                        "ref": "Fish/Concertina Barracuda/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -685,7 +539,8 @@
                     },
                     {
                         "name": "Voideye",
-                        "ref": "Fish/Voideye/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -740,72 +595,6 @@
                 ]
             },
             {
-                "name": "Beaked Moonfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Bearded Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Bifurcated Gar",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase2, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedAbyssalOrHadalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Black Grouper",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -818,11 +607,13 @@
                     },
                     {
                         "name": "Tusked Grouper",
-                        "ref": "Fish/Tusked Grouper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Voltaic Grouper",
-                        "ref": "Fish/Voltaic Grouper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -867,7 +658,8 @@
                     },
                     {
                         "name": "Scouring Bass",
-                        "ref": "Fish/Scouring Bass/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -948,7 +740,8 @@
                     },
                     {
                         "name": "Razormouth Tuna",
-                        "ref": "Fish/Razormouth Tuna/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1104,7 +897,8 @@
                     },
                     {
                         "name": "Decaying Blackmouth",
-                        "ref": "Fish/Decaying Blackmouth/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1164,7 +958,8 @@
                     },
                     {
                         "name": "Cleft-mouth Shark",
-                        "ref": "Fish/Cleft-mouth Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1190,74 +985,6 @@
                 ]
             },
             {
-                "name": "Blistered Tarpon",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand",
-                    "^$ShallowNets, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Blood Snapper",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Bloodskin Shark",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Blue Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -1269,7 +996,8 @@
                     },
                     {
                         "name": "Entangled Crab",
-                        "ref": "Fish/Entangled Crab/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1292,15 +1020,18 @@
                     },
                     {
                         "name": "Grotesque Mackerel",
-                        "ref": "Fish/Grotesque Mackerel/"
+                        "access_rules": [],
+                        "visibility_rules": [ "^$AberrationsRandomized" ]
                     },
                     {
                         "name": "Lumpy Mackerel",
-                        "ref": "Fish/Lumpy Mackerel/"
+                        "access_rules": [],
+                        "visibility_rules": [ "^$AberrationsRandomized" ]
                     },
                     {
                         "name": "Many-Eyed Mackerel",
-                        "ref": "Fish/Many-Eyed Mackerel/"
+                        "access_rules": [],
+                        "visibility_rules": [ "^$AberrationsRandomized" ]
                     }
                 ],
                 "map_locations": [
@@ -1393,50 +1124,6 @@
                 ]
             },
             {
-                "name": "Bony Wreckfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Boreal Shell",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase4, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedMangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Boreaspis",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -1451,7 +1138,8 @@
                     },
                     {
                         "name": "Boreal Shell",
-                        "ref": "Fish/Boreal Shell/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1499,28 +1187,6 @@
                 ]
             },
             {
-                "name": "Broken Arapaima",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase4, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedMangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Bronze Whaler",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -1533,7 +1199,8 @@
                     },
                     {
                         "name": "Bloodskin Shark",
-                        "ref": "Fish/Bloodskin Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1578,138 +1245,6 @@
                 ]
             },
             {
-                "name": "Brood Squid",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Brutes Crux",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$MangroveRods, ^$HasPackedExplosives, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Bubbling Char",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Bulbous Toothfish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Bursting Anglerfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Calcified Snailfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$HadalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Catfish",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -1722,7 +1257,8 @@
                     },
                     {
                         "name": "Nightwing Catfish",
-                        "ref": "Fish/Nightwing Catfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1798,28 +1334,6 @@
                 ]
             },
             {
-                "name": "Cerebral Crab",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Char",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -1834,7 +1348,8 @@
                     },
                     {
                         "name": "Bubbling Char",
-                        "ref": "Fish/Bubbling Char/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -1917,96 +1432,6 @@
                 ]
             },
             {
-                "name": "Charred Sunfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Clawfin Gar",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$MangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand",
-                    "^$MangroveNets, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Cleft-mouth Shark",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Clutching Nautilus",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase2, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedOceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Cod",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -2018,15 +1443,18 @@
                     },
                     {
                         "name": "All-Seeing Cod",
-                        "ref": "Fish/All-Seeing Cod/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Fanged Cod",
-                        "ref": "Fish/Fanged Cod/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Three-Headed Cod",
-                        "ref": "Fish/Three-Headed Cod/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2078,7 +1506,8 @@
                     },
                     {
                         "name": "Shapers Prime",
-                        "ref": "Fish/Shapers Prime/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2105,28 +1534,6 @@
                 ]
             },
             {
-                "name": "Collapsed Viperfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Colossal Squid",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -2141,7 +1548,8 @@
                     },
                     {
                         "name": "Pale Grasper",
-                        "ref": "Fish/Pale Grasper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2164,50 +1572,7 @@
                     },
                     {
                         "name": "Cerebral Crab",
-                        "ref": "Fish/Cerebral Crab/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Concertina Barracuda",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Congealed Rattail",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$HadalRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -2231,7 +1596,8 @@
                     },
                     {
                         "name": "Sprouting Eel",
-                        "ref": "Fish/Sprouting Eel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2265,28 +1631,6 @@
                 ]
             },
             {
-                "name": "Consumed Grouper",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Coral Grouper",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -2298,7 +1642,8 @@
                     },
                     {
                         "name": "Consumed Grouper",
-                        "ref": "Fish/Consumed Grouper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2339,94 +1684,6 @@
                 ]
             },
             {
-                "name": "Cortex Decorator",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Craterous Seer",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceNetsOnly, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Crawling Instar",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase4, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedShallowRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Crown of Nadir",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Crown of Thorns",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -2438,28 +1695,7 @@
                     },
                     {
                         "name": "Crown of Nadir",
-                        "ref": "Fish/Crown of Nadir/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Cursed Fangtooth",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -2484,7 +1720,8 @@
                     },
                     {
                         "name": "Infernal Eel",
-                        "ref": "Fish/Infernal Eel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2588,73 +1825,6 @@
                 ]
             },
             {
-                "name": "Cyclopean Flounder",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Cystic Trilobite",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase2, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Decaying Blackmouth",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Decorator Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -2666,51 +1836,7 @@
                     },
                     {
                         "name": "Cortex Decorator",
-                        "ref": "Fish/Cortex Decorator/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Decrepit Viperfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Defaced Skate",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$VolcanicRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine",
-                    "^$VolcanicNets, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -2735,7 +1861,8 @@
                     },
                     {
                         "name": "Withered Ray",
-                        "ref": "Fish/Withered Ray/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2769,28 +1896,6 @@
                 ]
             },
             {
-                "name": "Drifting Chrysalis",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase3, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedAbyssalOrHadalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Dunkleosteus",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -2805,7 +1910,8 @@
                     },
                     {
                         "name": "Excoriated Fiend",
-                        "ref": "Fish/Excoriated Fiend/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2860,7 +1966,8 @@
                     },
                     {
                         "name": "Sanguine Shark",
-                        "ref": "Fish/Sanguine Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -2901,205 +2008,6 @@
                 ]
             },
             {
-                "name": "Effigy Crab",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Entangled Crab",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Enthralled Stonefish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
-                    "^$ShallowNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Entwined Mullet",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Erupting Scorpion",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase5, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Excoriated Fiend",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase5, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedVolcanicRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Fallen Stars",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Famines End",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$HadalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Fanged Cod",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Fangtooth",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -3111,7 +2019,8 @@
                     },
                     {
                         "name": "Cursed Fangtooth",
-                        "ref": "Fish/Cursed Fangtooth/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3164,29 +2073,6 @@
                 ]
             },
             {
-                "name": "Feral Lizardfish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach",
-                    "^$IceNets, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Fiddler Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -3198,7 +2084,8 @@
                     },
                     {
                         "name": "Malignant Pincer",
-                        "ref": "Fish/Malignant Pincer/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3221,7 +2108,8 @@
                     },
                     {
                         "name": "Radiant Squid",
-                        "ref": "Fish/Radiant Squid/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3283,51 +2171,6 @@
                 ]
             },
             {
-                "name": "Flayed Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Fractalline Icefish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach",
-                    "^$IceNets, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Frilled Shark",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -3339,7 +2182,8 @@
                     },
                     {
                         "name": "Twisted Shark",
-                        "ref": "Fish/Twisted Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3399,11 +2243,13 @@
                     },
                     {
                         "name": "Clawfin Gar",
-                        "ref": "Fish/Clawfin Gar/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Grinning Gar",
-                        "ref": "Fish/Grinning Gar/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3500,51 +2346,6 @@
                 ]
             },
             {
-                "name": "Gazing Shark",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Gelatinous Stonefish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
-                    "^$ShallowNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Ghost Shark",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -3556,7 +2357,8 @@
                     },
                     {
                         "name": "Rapt Shark",
-                        "ref": "Fish/Rapt Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3640,7 +2442,8 @@
                     },
                     {
                         "name": "Ruptured Vessel",
-                        "ref": "Fish/Ruptured Vessel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3681,7 +2484,8 @@
                     },
                     {
                         "name": "Untouchable Wyrmfish",
-                        "ref": "Fish/Untouchable Wyrmfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3733,50 +2537,7 @@
                     },
                     {
                         "name": "Mire Screecher",
-                        "ref": "Fish/Mire Screecher/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Glaring Sunfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Gleaming Mullet",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -3800,7 +2561,8 @@
                     },
                     {
                         "name": "Medusa Octopus",
-                        "ref": "Fish/Medusa Octopus/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3841,28 +2603,6 @@
                 ]
             },
             {
-                "name": "Gnashing Perch",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Goblin Shark",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -3877,7 +2617,8 @@
                     },
                     {
                         "name": "Grisly Shark",
-                        "ref": "Fish/Grisly Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3936,7 +2677,8 @@
                     },
                     {
                         "name": "Brutes Crux",
-                        "ref": "Fish/Brutes Crux/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -3963,28 +2705,6 @@
                 ]
             },
             {
-                "name": "Grasping Snail",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Grey Eel",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -3997,11 +2717,13 @@
                     },
                     {
                         "name": "Barbed Eel",
-                        "ref": "Fish/Barbed Eel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Host Eel",
-                        "ref": "Fish/Host Eel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4060,11 +2782,13 @@
                     },
                     {
                         "name": "Entwined Mullet",
-                        "ref": "Fish/Entwined Mullet/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Gleaming Mullet",
-                        "ref": "Fish/Gleaming Mullet/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4201,73 +2925,6 @@
                 ]
             },
             {
-                "name": "Grinning Gar",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$MangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand",
-                    "^$MangroveNets, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Grisly Shark",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Grotesque Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Gulf Flounder",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -4280,11 +2937,13 @@
                     },
                     {
                         "name": "Cyclopean Flounder",
-                        "ref": "Fish/Cyclopean Flounder/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Riddled Flounder",
-                        "ref": "Fish/Riddled Flounder/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4322,7 +2981,8 @@
                     },
                     {
                         "name": "Famines End",
-                        "ref": "Fish/Famines End/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4360,7 +3020,8 @@
                     },
                     {
                         "name": "Gazing Shark",
-                        "ref": "Fish/Gazing Shark/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4408,51 +3069,6 @@
                 ]
             },
             {
-                "name": "Hinged Wolffish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Hooked Sailfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Horseshoe Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -4464,29 +3080,7 @@
                     },
                     {
                         "name": "Effigy Crab",
-                        "ref": "Fish/Effigy Crab/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Host Eel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -4514,15 +3108,18 @@
                     },
                     {
                         "name": "Fractalline Icefish",
-                        "ref": "Fish/Fractalline Icefish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Thawed Icefish",
-                        "ref": "Fish/Thawed Icefish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Astral Icefish",
-                        "ref": "Fish/Astral Icefish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4647,95 +3244,6 @@
                 ]
             },
             {
-                "name": "Imperious Lobster",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Infernal Eel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$VolcanicRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine",
-                    "^$VolcanicNets, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Inverted Husk",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase1, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Ivory Impaler",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase1, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedOceanicRods"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Kerygmachela",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -4750,7 +3258,8 @@
                     },
                     {
                         "name": "Drifting Chrysalis",
-                        "ref": "Fish/Drifting Chrysalis/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4805,28 +3314,7 @@
                     },
                     {
                         "name": "Kings Wreath",
-                        "ref": "Fish/Kings Wreath"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Kings Wreath",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -4853,7 +3341,8 @@
                     },
                     {
                         "name": "Silvering Lancetfish",
-                        "ref": "Fish/Silvering Lancetfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -4908,50 +3397,6 @@
                 ]
             },
             {
-                "name": "Latching Snapper",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Leeching Prawn",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Lizardfish",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -4967,7 +3412,8 @@
                     },
                     {
                         "name": "Feral Lizardfish",
-                        "ref": "Fish/Feral Lizardfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5040,7 +3486,8 @@
                     },
                     {
                         "name": "Twinned Eels",
-                        "ref": "Fish/Twinned Eels/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5141,7 +3588,8 @@
                     },
                     {
                         "name": "Perished Loosejaw",
-                        "ref": "Fish/Perished Loosejaw/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5203,28 +3651,6 @@
                 ]
             },
             {
-                "name": "Lumpy Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Mahi Mahi",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -5239,7 +3665,8 @@
                     },
                     {
                         "name": "Xeno Xeno",
-                        "ref": "Fish/Xeno Xeno/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5280,116 +3707,6 @@
                 ]
             },
             {
-                "name": "Malignant Pincer",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Many-Eyed Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Medusa Octopus",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Mimic Slug",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase3, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Mire Screecher",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Moonfish",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -5401,11 +3718,13 @@
                     },
                     {
                         "name": "Skeletal Moonfish",
-                        "ref": "Fish/Skeletal Moonfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Beaked Moonfish",
-                        "ref": "Fish/Beaked Moonfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5492,7 +3811,8 @@
                     },
                     {
                         "name": "Clutching Nautilus",
-                        "ref": "Fish/Clutching Nautilus/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5533,29 +3853,6 @@
                 ]
             },
             {
-                "name": "Nightwing Catfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$MangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand",
-                    "^$MangroveNets, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Nipponites",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -5570,7 +3867,8 @@
                     },
                     {
                         "name": "Wretched Nipper",
-                        "ref": "Fish/Wretched Nipper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5593,7 +3891,8 @@
                     },
                     {
                         "name": "Archons Burden",
-                        "ref": "Fish/Archons Burden/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5631,11 +3930,13 @@
                     },
                     {
                         "name": "Charred Sunfish",
-                        "ref": "Fish/Charred Sunfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Glaring Sunfish",
-                        "ref": "Fish/Glaring Sunfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5719,7 +4020,8 @@
                     },
                     {
                         "name": "Gnashing Perch",
-                        "ref": "Fish/Gnashing Perch/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5788,7 +4090,8 @@
                     },
                     {
                         "name": "Crawling Instar",
-                        "ref": "Fish/Crawling Instar/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5829,29 +4132,6 @@
                 ]
             },
             {
-                "name": "Ossified Searobin",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine",
-                    "^$ShallowNets, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Osteostracan",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -5866,7 +4146,8 @@
                     },
                     {
                         "name": "Plated Osteostracan",
-                        "ref": "Fish/Plated Osteostracan/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5947,7 +4228,8 @@
                     },
                     {
                         "name": "Anvilfish",
-                        "ref": "Fish/Anvilfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -5988,28 +4270,6 @@
                 ]
             },
             {
-                "name": "Pale Grasper",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceNetsOnly, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Pale Skate",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -6022,7 +4282,8 @@
                     },
                     {
                         "name": "Defaced Skate",
-                        "ref": "Fish/Defaced Skate/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6083,160 +4344,6 @@
                 ]
             },
             {
-                "name": "Parhelion Jellyfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CoastalNetsOnly, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Perished Loosejaw",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Plated Barbjaw",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase5, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedShallowRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Plated Osteostracan",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase1, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedShallowRods"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Primordial Shadow",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase4, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedMangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Radiant Squid",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Rapt Shark",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Rattail",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -6248,7 +4355,8 @@
                     },
                     {
                         "name": "Congealed Rattail",
-                        "ref": "Fish/Congealed Rattail/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6339,29 +4447,6 @@
                 ]
             },
             {
-                "name": "Razormouth Tuna",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean",
-                    "^$OceanicNets, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Red Snapper",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -6373,11 +4458,13 @@
                     },
                     {
                         "name": "Blood Snapper",
-                        "ref": "Fish/Blood Snapper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Latching Snapper",
-                        "ref": "Fish/Latching Snapper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6453,29 +4540,6 @@
                 ]
             },
             {
-                "name": "Riddled Flounder",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Rock Crab",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -6487,50 +4551,7 @@
                     },
                     {
                         "name": "Splintered Crab",
-                        "ref": "Fish/Splintered Crab/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Ruptured Vessel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$HadalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Sable Reacher",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -6555,11 +4576,13 @@
                     },
                     {
                         "name": "Sallow Sailfish",
-                        "ref": "Fish/Sallow Sailfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Hooked Sailfish",
-                        "ref": "Fish/Hooked Sailfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6623,73 +4646,6 @@
                 ]
             },
             {
-                "name": "Sallow Sailfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods",
-                    "^$OceanicNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Sanguine Shark",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase3, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedOceanicRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Savage Barracuda",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Sawfish",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -6704,7 +4660,8 @@
                     },
                     {
                         "name": "Plated Barbjaw",
-                        "ref": "Fish/Plated Barbjaw/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6756,28 +4713,7 @@
                     },
                     {
                         "name": "Leeching Prawn",
-                        "ref": "Fish/Leeching Prawn"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Scouring Bass",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -6804,7 +4740,8 @@
                     },
                     {
                         "name": "Inverted Husk",
-                        "ref": "Fish/Inverted Husk/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6830,7 +4767,8 @@
                     },
                     {
                         "name": "Erupting Scorpion",
-                        "ref": "Fish/Erupting Scorpion/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6856,7 +4794,8 @@
                     },
                     {
                         "name": "Mimic Slug",
-                        "ref": "Fish/Mimic Slug/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -6882,28 +4821,7 @@
                     },
                     {
                         "name": "Fallen Stars",
-                        "ref": "Fish/Fallen Stars/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Seizing Snailfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$HadalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -6928,7 +4846,8 @@
                     },
                     {
                         "name": "Vortex Interloper",
-                        "ref": "Fish/Vortex Interloper/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7004,138 +4923,6 @@
                 ]
             },
             {
-                "name": "Serpentine Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Shapers Prime",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$HasPackedExplosives, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Shard Ray",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Shattered Wreckfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Silvering Lancetfish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase2, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedCoastalRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Skeletal Moonfish",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInOpenOcean, ^$CanAccessOpenOcean"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Sleeper Shark",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -7150,7 +4937,8 @@
                     },
                     {
                         "name": "Sleepers Torment",
-                        "ref": "Fish/Sleepers Torment/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7177,50 +4965,6 @@
                 ]
             },
             {
-                "name": "Sleepers Torment",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$HasIceBreaker, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Snag Squid",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Snailfish",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -7232,11 +4976,13 @@
                     },
                     {
                         "name": "Calcified Snailfish",
-                        "ref": "Fish/Calcified Snailfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Seizing Snailfish",
-                        "ref": "Fish/Seizing Snailfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7274,11 +5020,13 @@
                     },
                     {
                         "name": "Serpentine Mackerel",
-                        "ref": "Fish/Serpentine Mackerel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Tattered Mackerel",
-                        "ref": "Fish/Tattered Mackerel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7368,7 +5116,8 @@
                     },
                     {
                         "name": "Vagrant Sollasina",
-                        "ref": "Fish/Vagrant Sollasina/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7434,7 +5183,8 @@
                     },
                     {
                         "name": "Umbral Puppet",
-                        "ref": "Fish/Umbral Puppet/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7457,50 +5207,7 @@
                     },
                     {
                         "name": "Imperious Lobster",
-                        "ref": "Fish/Imperious Lobster/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Splintered Crab",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Sprouting Eel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -7524,28 +5231,7 @@
                     },
                     {
                         "name": "Sable Reacher",
-                        "ref": "Fish/Sable Reacher/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Stalking Spiderfish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase3, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedAbyssalOrHadalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -7572,7 +5258,8 @@
                     },
                     {
                         "name": "Craterous Seer",
-                        "ref": "Fish/Craterous Seer/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7595,7 +5282,8 @@
                     },
                     {
                         "name": "Shard Ray",
-                        "ref": "Fish/Shard Ray/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7659,11 +5347,13 @@
                     },
                     {
                         "name": "Gelatinous Stonefish",
-                        "ref": "Fish/Gelatinous Stonefish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Enthralled Stonefish",
-                        "ref": "Fish/Enthralled Stonefish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7716,7 +5406,8 @@
                     },
                     {
                         "name": "Translucent Sturgeon",
-                        "ref": "Fish/Translucent Sturgeon/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7771,7 +5462,8 @@
                     },
                     {
                         "name": "Ivory Impaler",
-                        "ref": "Fish/Ivory Impaler/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7824,7 +5516,8 @@
                     },
                     {
                         "name": "Blistered Tarpon",
-                        "ref": "Fish/Blistered Tarpon/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -7907,73 +5600,6 @@
                 ]
             },
             {
-                "name": "Tattered Mackerel",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Thawed Icefish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$PaleReachDLC, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$IceRods, ^$CanFishInPaleReach, ^$CanAccessPaleReach",
-                    "^$IceNets, ^$CanFishInPaleReach, ^$CanAccessPaleReach"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Three-Headed Cod",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Tiger Mackerel",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -7985,11 +5611,13 @@
                     },
                     {
                         "name": "Flayed Mackerel",
-                        "ref": "Fish/Flayed Mackerel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Bearded Mackerel",
-                        "ref": "Fish/Bearded Mackerel/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8071,7 +5699,8 @@
                     },
                     {
                         "name": "Bulbous Toothfish",
-                        "ref": "Fish/Bulbous Toothfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8140,29 +5769,6 @@
                 ]
             },
             {
-                "name": "Translucent Sturgeon",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
-                    "^$OceanicNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Trilobite",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -8177,7 +5783,8 @@
                     },
                     {
                         "name": "Cystic Trilobite",
-                        "ref": "Fish/Cystic Trilobite/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8203,7 +5810,8 @@
                     },
                     {
                         "name": "Stalking Spiderfish",
-                        "ref": "Fish/Stalking Spiderfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8258,7 +5866,8 @@
                     },
                     {
                         "name": "Axial Matron",
-                        "ref": "Fish/Axial Matron/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8297,161 +5906,6 @@
                 ]
             },
             {
-                "name": "Tusked Grouper",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Twinned Eels",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$MangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Twisted Shark",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$VolcanicRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Umbral Puppet",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Untouchable Wyrmfish",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase5, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedAbyssalOrHadalRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Unveiled Vetulicolia",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase5, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedVolcanicRods, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Vagrant Sollasina",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase2, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedShallowRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Vetulicolia",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -8466,7 +5920,8 @@
                     },
                     {
                         "name": "Unveiled Vetulicolia",
-                        "ref": "Fish/Unveiled Vetulicolia/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8518,11 +5973,13 @@
                     },
                     {
                         "name": "Decrepit Viperfish",
-                        "ref": "Fish/Decrepit Viperfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Collapsed Viperfish",
-                        "ref": "Fish/Collapsed Viperfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8619,28 +6076,6 @@
                 ]
             },
             {
-                "name": "Voideye",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$AbyssalRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Volcano Snail",
                 "overlay_background": "#000000",
                 "access_rules": [
@@ -8652,75 +6087,7 @@
                     },
                     {
                         "name": "Grasping Snail",
-                        "ref": "Fish/Grasping Snail/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Voltaic Grouper",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$ShallowRods",
-                    "^$ShallowNets"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Vortex Interloper",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$MangroveRods, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand",
-                    "^$MangroveNets, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Withered Ray",
-                "overlay_background": "#000000",
-                "visibility_rules": [
-                    "^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$OceanicRods, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs",
-                    "^$OceanicNets, ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs"
-                ],
-                "sections": [
-                    {
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
                         "access_rules": []
                     }
                 ],
@@ -8747,7 +6114,8 @@
                     },
                     {
                         "name": "Hinged Wolffish",
-                        "ref": "Fish/Hinged Wolffish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8841,11 +6209,13 @@
                     },
                     {
                         "name": "Shattered Wreckfish",
-                        "ref": "Fish/Shattered Wreckfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     },
                     {
                         "name": "Bony Wreckfish",
-                        "ref": "Fish/Bony Wreckfish/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [
@@ -8893,50 +6263,6 @@
                 ]
             },
             {
-                "name": "Wretched Nipper",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase4, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
-                "name": "Xeno Xeno",
-                "overlay_background": "#000000",
-                "visibility_rules":[
-                    "$IronRigPhase3, ^$AberrationsRandomized"
-                ],
-                "access_rules": [
-                    "^$InfusedOceanicRods, ^$CanFishInStellarBasin, ^$CanAccessStellarBasin"
-                ],
-                "sections": [
-                    {
-                        "access_rules": []
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Fish",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Xiphactinus",
                 "overlay_background": "#000000",
                 "visibility_rules":[
@@ -8951,7 +6277,8 @@
                     },
                     {
                         "name": "Primordial Shadow",
-                        "ref": "Fish/Primordial Shadow/"
+                        "visibility_rules": [ "^$AberrationsRandomized" ],
+                        "access_rules": []
                     }
                 ],
                 "map_locations": [

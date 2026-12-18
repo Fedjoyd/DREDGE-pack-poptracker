@@ -189,7 +189,7 @@ function onClear(slot_data)
     for _, location_array in pairs(LOCATION_MAPPING) do
         for _, location in pairs(location_array) do
             if location then
-                local location_obj = Tracker:FindObjectForCode(location.."/") -- added << .."/" >> for getting the section and not the location
+                local location_obj = Tracker:FindObjectForCode(location) -- remove << .."/" >> for getting the section and not the location
                 if location_obj then
                     if location:sub(1, 1) == "@" then
                         if custom_storage_item.MANUAL_LOCATIONS[ROOM_SEED][location_obj.FullID] then
@@ -309,7 +309,7 @@ function onLocation(location_id, location_name)
     end
 
     for _, location in pairs(location_array) do
-        local location_obj = Tracker:FindObjectForCode(location.."/") -- added << .."/" >> for getting the section and not the location
+        local location_obj = Tracker:FindObjectForCode(location) -- remove << .."/" >> for getting the section and not the location
         if location_obj then
             if location:sub(1, 1) == "@" then
                 location_obj.AvailableChestCount = location_obj.AvailableChestCount - 1
