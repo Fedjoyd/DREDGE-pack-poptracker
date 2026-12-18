@@ -23,7 +23,7 @@
                     },
                     {
                         "name": "Crab - Cerebral Crab",
-                        "ref": "Fish/Cerebral Crab/"
+                        "ref": "Fish/Common Crab/Cerebral Crab"
                     },
                     {
                         "name": "Crab - Fiddler Crab",
@@ -31,7 +31,7 @@
                     },
                     {
                         "name": "Crab - Malignant Pincer",
-                        "ref": "Fish/Malignant Pincer/"
+                        "ref": "Fish/Fiddler Crab/Malignant Pincer"
                     },
                     {
                         "name": "Crab - Sea Cucumber",
@@ -39,7 +39,7 @@
                     },
                     {
                         "name": "Crab - Inverted Husk",
-                        "ref": "Fish/Inverted Husk/"
+                        "ref": "Fish/Sea Cucumber/Inverted Husk"
                     },
 
                     {
@@ -140,15 +140,15 @@
                     },
                     {
                         "name": "Fish - Grotesque Mackerel",
-                        "ref": "Fish/Grotesque Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Grotesque Mackerel"
                     },
                     {
                         "name": "Fish - Lumpy Mackerel",
-                        "ref": "Fish/Lumpy Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Lumpy Mackerel"
                     },
                     {
                         "name": "Fish - Many-Eyed Mackerel",
-                        "ref": "Fish/Many-Eyed Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Many-Eyed Mackerel"
                     },
                     {
                         "name": "Fish - Cod",
@@ -156,15 +156,15 @@
                     },
                     {
                         "name": "Fish - All-Seeing Cod",
-                        "ref": "Fish/All-Seeing Cod/"
+                        "ref": "Fish/Cod/All-Seeing Cod"
                     },
                     {
                         "name": "Fish - Fanged Cod",
-                        "ref": "Fish/Fanged Cod/"
+                        "ref": "Fish/Cod/Fanged Cod"
                     },
                     {
                         "name": "Fish - Three-Headed Cod",
-                        "ref": "Fish/Three-Headed Cod/"
+                        "ref": "Fish/Cod/Three-Headed Cod"
                     },
                     {
                         "name": "Fish - Arrow Squid",
@@ -172,11 +172,11 @@
                     },
                     {
                         "name": "Fish - Brood Squid",
-                        "ref": "Fish/Brood Squid/"
+                        "ref": "Fish/Arrow Squid/Brood Squid"
                     },
                     {
                         "name": "Fish - Snag Squid",
-                        "ref": "Fish/Snag Squid/"
+                        "ref": "Fish/Arrow Squid/Snag Squid"
                     },
                     {
                         "name": "Fish - Grey Eel",
@@ -184,11 +184,11 @@
                     },
                     {
                         "name": "Fish - Barbed Eel",
-                        "ref": "Fish/Barbed Eel/"
+                        "ref": "Fish/Grey Eel/Barbed Eel"
                     },
                     {
                         "name": "Fish - Host Eel",
-                        "ref": "Fish/Host Eel/"
+                        "ref": "Fish/Grey Eel/Host Eel"
                     },
                     {
                         "name": "Fish - Gulf Flounder",
@@ -196,11 +196,11 @@
                     },
                     {
                         "name": "Fish - Cyclopean Flounder",
-                        "ref": "Fish/Cyclopean Flounder/"
+                        "ref": "Fish/Gulf Flounder/Cyclopean Flounder"
                     },
                     {
                         "name": "Fish - Riddled Flounder",
-                        "ref": "Fish/Riddled Flounder/"
+                        "ref": "Fish/Gulf Flounder/Riddled Flounder"
                     },
                     {
                         "name": "Fish - Black Grouper",
@@ -208,11 +208,11 @@
                     },
                     {
                         "name": "Fish - Tusked Grouper",
-                        "ref": "Fish/Tusked Grouper/"
+                        "ref": "Fish/Black Grouper/Tusked Grouper"
                     },
                     {
                         "name": "Fish - Voltaic Grouper",
-                        "ref": "Fish/Voltaic Grouper/"
+                        "ref": "Fish/Black Grouper/Voltaic Grouper"
                     },
                     {
                         "name": "Fish - Stingray",
@@ -220,7 +220,7 @@
                     },
                     {
                         "name": "Fish - Shard Ray",
-                        "ref": "Fish/Shard Ray/"
+                        "ref": "Fish/Stingray/Shard Ray"
                     },
                     {
                         "name": "Fish - Sailfish",
@@ -228,11 +228,11 @@
                     },
                     {
                         "name": "Fish - Sallow Sailfish",
-                        "ref": "Fish/Sallow Sailfish/"
+                        "ref": "Fish/Sailfish/Sallow Sailfish"
                     },
                     {
                         "name": "Fish - Hooked Sailfish",
-                        "ref": "Fish/Hooked Sailfish/"
+                        "ref": "Fish/Sailfish/Hooked Sailfish"
                     },
                     {
                         "name": "Fish - Bronze Whaler",
@@ -240,7 +240,7 @@
                     },
                     {
                         "name": "Fish - Bloodskin Shark",
-                        "ref": "Fish/Bloodskin Shark/"
+                        "ref": "Fish/Bronze Whaler/Bloodskin Shark"
                     },
                     {
                         "name": "Fish - Blacktip Reef Shark",
@@ -248,7 +248,7 @@
                     },
                     {
                         "name": "Fish - Cleft-mouth Shark",
-                        "ref": "Fish/Cleft-mouth Shark/"
+                        "ref": "Fish/Blacktip Reef Shark/Cleft-mouth Shark"
                     },
                     {
                         "name": "Fish - Osteostracan",
@@ -256,7 +256,7 @@
                     },
                     {
                         "name": "Fish - Plated Osteostracan",
-                        "ref": "Fish/Plated Osteostracan/"
+                        "ref": "Fish/Osteostracan/Plated Osteostracan"
                     },
                     {
                         "name": "Fish - Tullimonstrum",
@@ -264,7 +264,7 @@
                     },
                     {
                         "name": "Fish - Axial Matron",
-                        "ref": "Fish/Axial Matron/"
+                        "ref": "Fish/Tullimonstrum/Axial Matron"
                     },
                     {
                         "name": "Fish - Paddlefish",
@@ -272,7 +272,7 @@
                     },
                     {
                         "name": "Fish - Anvilfish",
-                        "ref": "Fish/Anvilfish/"
+                        "ref": "Fish/Paddlefish/Anvilfish"
                     },
                     {
                         "name": "Fish - Swordfish",
@@ -280,7 +280,7 @@
                     },
                     {
                         "name": "Fish - Ivory Impaler",
-                        "ref": "Fish/Ivory Impaler/"
+                        "ref": "Fish/Swordfish/Ivory Impaler"
                     }
                 ],
                 "map_locations": [
@@ -308,7 +308,7 @@
                     },
                     {
                         "name": "Crab - Splintered Crab",
-                        "ref": "Fish/Splintered Crab/"
+                        "ref": "Fish/Rock Crab/Splintered Crab"
                     },
                     {
                         "name": "Crab - Decorator Crab",
@@ -316,7 +316,7 @@
                     },
                     {
                         "name": "Crab - Cortex Decorator",
-                        "ref": "Fish/Cortex Decorator/"
+                        "ref": "Fish/Decorator Crab/Cortex Decorator"
                     },
                     {
                         "name": "Crab - Trilobite",
@@ -324,7 +324,7 @@
                     },
                     {
                         "name": "Crab - Cystic Trilobite",
-                        "ref": "Fish/Cystic Trilobite/"
+                        "ref": "Fish/Trilobite/Cystic Trilobite"
                     },
 
                     {
@@ -453,7 +453,7 @@
                     },
                     {
                         "name": "Fish - Gnashing Perch",
-                        "ref": "Fish/Gnashing Perch/"
+                        "ref": "Fish/Oceanic Perch/Gnashing Perch"
                     },
                     {
                         "name": "Fish - Tiger Mackerel",
@@ -461,11 +461,11 @@
                     },
                     {
                         "name": "Fish - Flayed Mackerel",
-                        "ref": "Fish/Flayed Mackerel/"
+                        "ref": "Fish/Tiger Mackerel/Flayed Mackerel"
                     },
                     {
                         "name": "Fish - Bearded Mackerel",
-                        "ref": "Fish/Bearded Mackerel/"
+                        "ref": "Fish/Tiger Mackerel/Bearded Mackerel"
                     },
                     {
                         "name": "Fish - Black Sea Bass",
@@ -473,7 +473,7 @@
                     },
                     {
                         "name": "Fish - Scouring Bass",
-                        "ref": "Fish/Scouring Bass/"
+                        "ref": "Fish/Black Sea Bass/Scouring Bass"
                     },
                     {
                         "name": "Fish - Stonefish",
@@ -481,11 +481,11 @@
                     },
                     {
                         "name": "Fish - Gelatinous Stonefish",
-                        "ref": "Fish/Gelatinous Stonefish/"
+                        "ref": "Fish/Stonefish/Gelatinous Stonefish"
                     },
                     {
                         "name": "Fish - Enthralled Stonefish",
-                        "ref": "Fish/Enthralled Stonefish/"
+                        "ref": "Fish/Stonefish/Enthralled Stonefish"
                     },
                     {
                         "name": "Fish - Blackmouth Salmon",
@@ -493,7 +493,7 @@
                     },
                     {
                         "name": "Fish - Decaying Blackmouth",
-                        "ref": "Fish/Decaying Blackmouth/"
+                        "ref": "Fish/Blackmouth Salmon/Decaying Blackmouth"
                     },
                     {
                         "name": "Fish - Conger Eel",
@@ -501,7 +501,7 @@
                     },
                     {
                         "name": "Fish - Sprouting Eel",
-                        "ref": "Fish/Sprouting Eel/"
+                        "ref": "Fish/Conger Eel/Sprouting Eel"
                     },
                     {
                         "name": "Fish - Devil Ray",
@@ -509,7 +509,7 @@
                     },
                     {
                         "name": "Fish - Withered Ray",
-                        "ref": "Fish/Withered Ray/"
+                        "ref": "Fish/Devil Ray/Withered Ray"
                     },
                     {
                         "name": "Fish - Sturgeon",
@@ -517,7 +517,7 @@
                     },
                     {
                         "name": "Fish - Translucent Sturgeon",
-                        "ref": "Fish/Translucent Sturgeon/"
+                        "ref": "Fish/Sturgeon/Translucent Sturgeon"
                     },
                     {
                         "name": "Fish - Wreckfish",
@@ -525,11 +525,11 @@
                     },
                     {
                         "name": "Fish - Shattered Wreckfish",
-                        "ref": "Fish/Shattered Wreckfish/"
+                        "ref": "Fish/Wreckfish/Shattered Wreckfish"
                     },
                     {
                         "name": "Fish - Bony Wreckfish",
-                        "ref": "Fish/Bony Wreckfish/"
+                        "ref": "Fish/Wreckfish/Bony Wreckfish"
                     },
                     {
                         "name": "Fish - Nautilus",
@@ -537,7 +537,7 @@
                     },
                     {
                         "name": "Fish - Clutching Nautilus",
-                        "ref": "Fish/Clutching Nautilus/"
+                        "ref": "Fish/Nautilus/Clutching Nautilus"
                     },
                     {
                         "name": "Fish - Sollasina",
@@ -545,7 +545,7 @@
                     },
                     {
                         "name": "Fish - Vagrant Sollasina",
-                        "ref": "Fish/Vagrant Sollasina/"
+                        "ref": "Fish/Sollasina/Vagrant Sollasina"
                     },
                     {
                         "name": "Fish - Abyssal Gar",
@@ -553,7 +553,7 @@
                     },
                     {
                         "name": "Fish - Bifurcated Gar",
-                        "ref": "Fish/Bifurcated Gar/"
+                        "ref": "Fish/Abyssal Gar/Bifurcated Gar"
                     },
                     {
                         "name": "Fish - Lancetfish",
@@ -561,7 +561,7 @@
                     },
                     {
                         "name": "Fish - Silvering Lancetfish",
-                        "ref": "Fish/Silvering Lancetfish/"
+                        "ref": "Fish/Lancetfish/Silvering Lancetfish"
                     },
                     {
                         "name": "Fish - Oarfish",
@@ -569,7 +569,7 @@
                     },
                     {
                         "name": "Fish - Archons Burden",
-                        "ref": "Fish/Archons Burden/"
+                        "ref": "Fish/Oarfish/Archons Burden"
                     }
                 ],
                 "map_locations": [
@@ -597,7 +597,7 @@
                     },
                     {
                         "name": "Crab - Crown of Nadir",
-                        "ref": "Fish/Crown of Nadir/"
+                        "ref": "Fish/Crown of Thorns/Crown of Nadir"
                     },
                     {
                         "name": "Crab - Blue Crab",
@@ -605,7 +605,7 @@
                     },
                     {
                         "name": "Crab - Entangled Crab",
-                        "ref": "Fish/Entangled Crab/"
+                        "ref": "Fish/Blue Crab/Entangled Crab"
                     },
                     {
                         "name": "Crab - Spiny Lobster",
@@ -613,7 +613,7 @@
                     },
                     {
                         "name": "Crab - Imperious Lobster",
-                        "ref": "Fish/Imperious Lobster/"
+                        "ref": "Fish/Spiny Lobster/Imperious Lobster"
                     },
                     {
                         "name": "Crab - Sea Slug",
@@ -621,7 +621,7 @@
                     },
                     {
                         "name": "Crab - Mimic Slug",
-                        "ref": "Fish/Mimic Slug/"
+                        "ref": "Fish/Sea Slug/Mimic Slug"
                     },
 
                     {
@@ -743,7 +743,7 @@
                     },
                     {
                         "name": "Fish - Parhelion Jellyfish",
-                        "ref": "Fish/Parhelion Jellyfish/"
+                        "ref": "Fish/Aurora Jellyfish/Parhelion Jellyfish"
                     },
                     {
                         "name": "Fish - Fangtooth",
@@ -751,7 +751,7 @@
                     },
                     {
                         "name": "Fish - Cursed Fangtooth",
-                        "ref": "Fish/Cursed Fangtooth/"
+                        "ref": "Fish/Fangtooth/Cursed Fangtooth"
                     },
                     {
                         "name": "Fish - Barreleye",
@@ -759,7 +759,7 @@
                     },
                     {
                         "name": "Fish - Voideye",
-                        "ref": "Fish/Voideye/"
+                        "ref": "Fish/Barreleye/Voideye"
                     },
                     {
                         "name": "Fish - Firefly Squid",
@@ -767,7 +767,7 @@
                     },
                     {
                         "name": "Fish - Radiant Squid",
-                        "ref": "Fish/Radiant Squid/"
+                        "ref": "Fish/Firefly Squid/Radiant Squid"
                     },
                     {
                         "name": "Fish - Red Snapper",
@@ -775,11 +775,11 @@
                     },
                     {
                         "name": "Fish - Blood Snapper",
-                        "ref": "Fish/Blood Snapper/"
+                        "ref": "Fish/Red Snapper/Blood Snapper"
                     },
                     {
                         "name": "Fish - Latching Snapper",
-                        "ref": "Fish/Latching Snapper/"
+                        "ref": "Fish/Red Snapper/Latching Snapper"
                     },
                     {
                         "name": "Fish - Giant Amphipod",
@@ -787,7 +787,7 @@
                     },
                     {
                         "name": "Fish - Ruptured Vessel",
-                        "ref": "Fish/Ruptured Vessel/"
+                        "ref": "Fish/Giant Amphipod/Ruptured Vessel"
                     },
                     {
                         "name": "Fish - Loosejaw",
@@ -795,7 +795,7 @@
                     },
                     {
                         "name": "Fish - Perished Loosejaw",
-                        "ref": "Fish/Perished Loosejaw/"
+                        "ref": "Fish/Loosejaw/Perished Loosejaw"
                     },
                     {
                         "name": "Fish - Snailfish",
@@ -803,11 +803,11 @@
                     },
                     {
                         "name": "Fish - Calcified Snailfish",
-                        "ref": "Fish/Calcified Snailfish/"
+                        "ref": "Fish/Snailfish/Calcified Snailfish"
                     },
                     {
                         "name": "Fish - Seizing Snailfish",
-                        "ref": "Fish/Seizing Snailfish/"
+                        "ref": "Fish/Snailfish/Seizing Snailfish"
                     },
                     {
                         "name": "Fish - Coral Grouper",
@@ -815,7 +815,7 @@
                     },
                     {
                         "name": "Fish - Consumed Grouper",
-                        "ref": "Fish/Consumed Grouper/"
+                        "ref": "Fish/Coral Grouper/Consumed Grouper"
                     },
                     {
                         "name": "Fish - Glowing Octopus",
@@ -823,7 +823,7 @@
                     },
                     {
                         "name": "Fish - Medusa Octopus",
-                        "ref": "Fish/Medusa Octopus/"
+                        "ref": "Fish/Glowing Octopus/Medusa Octopus"
                     },
                     {
                         "name": "Fish - Anglerfish",
@@ -831,7 +831,7 @@
                     },
                     {
                         "name": "Fish - Bursting Anglerfish",
-                        "ref": "Fish/Bursting Anglerfish/"
+                        "ref": "Fish/Anglerfish/Bursting Anglerfish"
                     },
                     {
                         "name": "Fish - Barracuda",
@@ -839,11 +839,11 @@
                     },
                     {
                         "name": "Fish - Savage Barracuda",
-                        "ref": "Fish/Savage Barracuda/"
+                        "ref": "Fish/Barracuda/Savage Barracuda"
                     },
                     {
                         "name": "Fish - Concertina Barracuda",
-                        "ref": "Fish/Concertina Barracuda/"
+                        "ref": "Fish/Barracuda/Concertina Barracuda"
                     },
                     {
                         "name": "Fish - Hammerhead Shark",
@@ -851,7 +851,7 @@
                     },
                     {
                         "name": "Fish - Gazing Shark",
-                        "ref": "Fish/Gazing Shark/"
+                        "ref": "Fish/Hammerhead Shark/Gazing Shark"
                     },
                     {
                         "name": "Fish - Mahi Mahi",
@@ -859,7 +859,7 @@
                     },
                     {
                         "name": "Fish - Xeno Xeno",
-                        "ref": "Fish/Xeno Xeno/"
+                        "ref": "Fish/Mahi Mahi/Xeno Xeno"
                     },
                     {
                         "name": "Fish - Tripod Spiderfish",
@@ -867,7 +867,7 @@
                     },
                     {
                         "name": "Fish - Stalking Spiderfish",
-                        "ref": "Fish/Stalking Spiderfish/"
+                        "ref": "Fish/Tripod Spiderfish/Stalking Spiderfish"
                     },
                     {
                         "name": "Fish - Kerygmachela",
@@ -875,7 +875,7 @@
                     },
                     {
                         "name": "Fish - Drifting Chrysalis",
-                        "ref": "Fish/Drifting Chrysalis/"
+                        "ref": "Fish/Kerygmachela/Drifting Chrysalis"
                     },
                     {
                         "name": "Fish - Eagle Shark",
@@ -883,7 +883,7 @@
                     },
                     {
                         "name": "Fish - Sanguine Shark",
-                        "ref": "Fish/Sanguine Shark/"
+                        "ref": "Fish/Eagle Shark/Sanguine Shark"
                     },
                     {
                         "name": "Fish - Gulper Eel",
@@ -891,7 +891,7 @@
                     },
                     {
                         "name": "Fish - Famines End",
-                        "ref": "Fish/Famines End/"
+                        "ref": "Fish/Gulper Eel/Famines End"
                     }
                 ],
                 "map_locations": [
@@ -919,7 +919,7 @@
                     },
                     {
                         "name": "Crab - Effigy Crab",
-                        "ref": "Fish/Effigy Crab/"
+                        "ref": "Fish/Horseshoe Crab/Effigy Crab"
                     },
                     {
                         "name": "Crab - Giant Mud Crab",
@@ -927,7 +927,7 @@
                     },
                     {
                         "name": "Crab - Mire Screecher",
-                        "ref": "Fish/Mire Screecher/"
+                        "ref": "Fish/Giant Mud Crab/Mire Screecher"
                     },
                     {
                         "name": "Crab - Nipponites",
@@ -935,7 +935,7 @@
                     },
                     {
                         "name": "Crab - Wretched Nipper",
-                        "ref": "Fish/Wretched Nipper/"
+                        "ref": "Fish/Nipponites/Wretched Nipper"
                     },
 
                     {
@@ -1024,11 +1024,11 @@
                     },
                     {
                         "name": "Fish - Entwined Mullet",
-                        "ref": "Fish/Entwined Mullet/"
+                        "ref": "Fish/Grey Mullet/Entwined Mullet"
                     },
                     {
                         "name": "Fish - Gleaming Mullet",
-                        "ref": "Fish/Gleaming Mullet/"
+                        "ref": "Fish/Grey Mullet/Gleaming Mullet"
                     },
                     {
                         "name": "Fish - Tarpon",
@@ -1036,7 +1036,7 @@
                     },
                     {
                         "name": "Fish - Blistered Tarpon",
-                        "ref": "Fish/Blistered Tarpon/"
+                        "ref": "Fish/Tarpon/Blistered Tarpon"
                     },
                     {
                         "name": "Fish - Sergeant Fish",
@@ -1044,7 +1044,7 @@
                     },
                     {
                         "name": "Fish - Vortex Interloper",
-                        "ref": "Fish/Vortex Interloper/"
+                        "ref": "Fish/Sergeant Fish/Vortex Interloper"
                     },
                     {
                         "name": "Fish - Gar",
@@ -1052,11 +1052,11 @@
                     },
                     {
                         "name": "Fish - Clawfin Gar",
-                        "ref": "Fish/Clawfin Gar/"
+                        "ref": "Fish/Gar/Clawfin Gar"
                     },
                     {
                         "name": "Fish - Grinning Gar",
-                        "ref": "Fish/Grinning Gar/"
+                        "ref": "Fish/Gar/Grinning Gar"
                     },
                     {
                         "name": "Fish - Longfin Eel",
@@ -1064,7 +1064,7 @@
                     },
                     {
                         "name": "Fish - Twinned Eels",
-                        "ref": "Fish/Twinned Eels/"
+                        "ref": "Fish/Longfin Eel/Twinned Eels"
                     },
                     {
                         "name": "Fish - Catfish",
@@ -1072,7 +1072,7 @@
                     },
                     {
                         "name": "Fish - Nightwing Catfish",
-                        "ref": "Fish/Nightwing Catfish/"
+                        "ref": "Fish/Catfish/Nightwing Catfish"
                     },
                     {
                         "name": "Fish - Opabinia",
@@ -1080,7 +1080,7 @@
                     },
                     {
                         "name": "Fish - Crawling Instar",
-                        "ref": "Fish/Crawling Instar/"
+                        "ref": "Fish/Opabinia/Crawling Instar"
                     },
                     {
                         "name": "Fish - Boreaspis",
@@ -1088,7 +1088,7 @@
                     },
                     {
                         "name": "Fish - Boreal Shell",
-                        "ref": "Fish/Boreal Shell/"
+                        "ref": "Fish/Boreaspis/Boreal Shell"
                     },
                     {
                         "name": "Fish - Arapaima",
@@ -1096,7 +1096,7 @@
                     },
                     {
                         "name": "Fish - Broken Arapaima",
-                        "ref": "Fish/Broken Arapaima/"
+                        "ref": "Fish/Arapaima/Broken Arapaima"
                     },
                     {
                         "name": "Fish - Xiphactinus",
@@ -1104,7 +1104,7 @@
                     },
                     {
                         "name": "Fish - Primordial Shadow",
-                        "ref": "Fish/Primordial Shadow/"
+                        "ref": "Fish/Xiphactinus/Primordial Shadow"
                     },
                     {
                         "name": "Fish - Goliath Tigerfish",
@@ -1112,7 +1112,7 @@
                     },
                     {
                         "name": "Fish - Brutes Crux",
-                        "ref": "Fish/Brutes Crux/"
+                        "ref": "Fish/Goliath Tigerfish/Brutes Crux"
                     }
                 ],
                 "map_locations": [
@@ -1140,7 +1140,7 @@
                     },
                     {
                         "name": "Crab - Grasping Snail",
-                        "ref": "Fish/Grasping Snail/"
+                        "ref": "Fish/Volcano Snail/Grasping Snail"
                     },
                     {
                         "name": "Crab - Squat Lobster",
@@ -1148,7 +1148,7 @@
                     },
                     {
                         "name": "Crab - Sable Reacher",
-                        "ref": "Fish/Sable Reacher/"
+                        "ref": "Fish/Squat Lobster/Sable Reacher"
                     },
                     {
                         "name": "Crab - Spider Crab",
@@ -1156,7 +1156,7 @@
                     },
                     {
                         "name": "Crab - Umbral Puppet",
-                        "ref": "Fish/Umbral Puppet/"
+                        "ref": "Fish/Spider Crab/Umbral Puppet"
                     },
                     {
                         "name": "Crab - Sea Scorpion",
@@ -1164,7 +1164,7 @@
                     },
                     {
                         "name": "Crab - Erupting Scorpion",
-                        "ref": "Fish/Erupting Scorpion/"
+                        "ref": "Fish/Sea Scorpion/Erupting Scorpion"
                     },
 
                     {
@@ -1304,7 +1304,7 @@
                     },
                     {
                         "name": "Fish - Ossified Searobin",
-                        "ref": "Fish/Ossified Searobin/"
+                        "ref": "Fish/Armored Searobin/Ossified Searobin"
                     },
                     {
                         "name": "Fish - Cusk Eel",
@@ -1312,7 +1312,7 @@
                     },
                     {
                         "name": "Fish - Infernal Eel",
-                        "ref": "Fish/Infernal Eel/"
+                        "ref": "Fish/Cusk Eel/Infernal Eel"
                     },
                     {
                         "name": "Fish - Snake Mackerel",
@@ -1320,11 +1320,11 @@
                     },
                     {
                         "name": "Fish - Serpentine Mackerel",
-                        "ref": "Fish/Serpentine Mackerel/"
+                        "ref": "Fish/Snake Mackerel/Serpentine Mackerel"
                     },
                     {
                         "name": "Fish - Tattered Mackerel",
-                        "ref": "Fish/Tattered Mackerel/"
+                        "ref": "Fish/Snake Mackerel/Tattered Mackerel"
                     },
                     {
                         "name": "Fish - Pale Skate",
@@ -1332,7 +1332,7 @@
                     },
                     {
                         "name": "Fish - Defaced Skate",
-                        "ref": "Fish/Defaced Skate/"
+                        "ref": "Fish/Pale Skate/Defaced Skate"
                     },
                     {
                         "name": "Fish - Ghost Shark",
@@ -1340,7 +1340,7 @@
                     },
                     {
                         "name": "Rapt Shark",
-                        "ref": "Fish/Rapt Shark/"
+                        "ref": "Fish/Ghost Shark/Rapt Shark"
                     },
                     {
                         "name": "Fish - Frilled Shark",
@@ -1348,7 +1348,7 @@
                     },
                     {
                         "name": "Fish - Twisted Shark",
-                        "ref": "Fish/Twisted Shark/"
+                        "ref": "Fish/Frilled Shark/Twisted Shark"
                     },
                     {
                         "name": "Fish - Vetulicolia",
@@ -1356,7 +1356,7 @@
                     },
                     {
                         "name": "Fish - Unveiled Vetulicolia",
-                        "ref": "Fish/Unveiled Vetulicolia/"
+                        "ref": "Fish/Vetulicolia/Unveiled Vetulicolia"
                     },
                     {
                         "name": "Fish - Sawfish",
@@ -1364,7 +1364,7 @@
                     },
                     {
                         "name": "Fish - Plated Barbjaw",
-                        "ref": "Fish/Plated Barbjaw/"
+                        "ref": "Fish/Sawfish/Plated Barbjaw"
                     },
                     {
                         "name": "Fish - Giant Dragonfish",
@@ -1372,7 +1372,7 @@
                     },
                     {
                         "name": "Fish - Untouchable Wyrmfish",
-                        "ref": "Fish/Untouchable Wyrmfish/"
+                        "ref": "Fish/Giant Dragonfish/Untouchable Wyrmfish"
                     },
                     {
                         "name": "Fish - Dunkleosteus",
@@ -1380,7 +1380,7 @@
                     },
                     {
                         "name": "Fish - Excoriated Fiend",
-                        "ref": "Fish/Excoriated Fiend/"
+                        "ref": "Fish/Dunkleosteus/Excoriated Fiend"
                     },
                     {
                         "name": "Fish - Coelacanth",
@@ -1388,7 +1388,7 @@
                     },
                     {
                         "name": "Fish - Shapers Prime",
-                        "ref": "Fish/Shapers Prime/"
+                        "ref": "Fish/Coelacanth/Shapers Prime"
                     }
                 ],
                 "map_locations": [
@@ -1419,7 +1419,7 @@
                     },
                     {
                         "name": "Crab - Fallen Stars",
-                        "ref": "Fish/Fallen Stars/"
+                        "ref": "Fish/Sea Stars/Fallen Stars"
                     },
                     {
                         "name": "Crab - King Crab",
@@ -1427,7 +1427,7 @@
                     },
                     {
                         "name": "Crab - Kings Wreath",
-                        "ref": "Fish/Kings Wreath/"
+                        "ref": "Fish/King Crab/Kings Wreath"
                     },
 
                     {
@@ -1518,15 +1518,15 @@
                     },
                     {
                         "name": "Fish - Fractalline Icefish",
-                        "ref": "Fish/Fractalline Icefish/"
+                        "ref": "Fish/Icefish/Fractalline Icefish"
                     },
                     {
                         "name": "Fish - Thawed Icefish",
-                        "ref": "Fish/Thawed Icefish/"
+                        "ref": "Fish/Icefish/Thawed Icefish"
                     },
                     {
                         "name": "Fish - Astral Icefish",
-                        "ref": "Fish/Astral Icefish/"
+                        "ref": "Fish/Icefish/Astral Icefish"
                     },
                     {
                         "name": "Fish - Char",
@@ -1534,7 +1534,7 @@
                     },
                     {
                         "name": "Fish - Bubbling Char",
-                        "ref": "Fish/Bubbling Char/"
+                        "ref": "Fish/Char/Bubbling Char"
                     },
                     {
                         "name": "Fish - Wolffish",
@@ -1542,7 +1542,7 @@
                     },
                     {
                         "name": "Fish - Hinged Wolffish",
-                        "ref": "Fish/Hinged Wolffish/"
+                        "ref": "Fish/Wolffish/Hinged Wolffish"
                     },
                     {
                         "name": "Fish - Stargazer",
@@ -1550,7 +1550,7 @@
                     },
                     {
                         "name": "Fish - Craterous Seer",
-                        "ref": "Fish/Craterous Seer/"
+                        "ref": "Fish/Stargazer/Craterous Seer"
                     },
                     {
                         "name": "Fish - Lizardfish",
@@ -1558,7 +1558,7 @@
                     },
                     {
                         "name": "Fish - Feral Lizardfish",
-                        "ref": "Fish/Feral Lizardfish/"
+                        "ref": "Fish/Lizardfish/Feral Lizardfish"
                     },
                     {
                         "name": "Fish - Toothfish",
@@ -1566,7 +1566,7 @@
                     },
                     {
                         "name": "Fish - Bulbous Toothfish",
-                        "ref": "Fish/Bulbous Toothfish/"
+                        "ref": "Fish/Toothfish/Bulbous Toothfish"
                     },
                     {
                         "name": "Fish - Goblin Shark",
@@ -1574,7 +1574,7 @@
                     },
                     {
                         "name": "Fish - Grisly Shark",
-                        "ref": "Fish/Grisly Shark/"
+                        "ref": "Fish/Goblin Shark/Grisly Shark"
                     },
                     {
                         "name": "Fish - Colossal Squid",
@@ -1582,7 +1582,7 @@
                     },
                     {
                         "name": "Fish - Pale Grasper",
-                        "ref": "Fish/Pale Grasper/"
+                        "ref": "Fish/Colossal Squid/Pale Grasper"
                     },
                     {
                         "name": "Fish - Sleeper Shark",
@@ -1590,7 +1590,7 @@
                     },
                     {
                         "name": "Fish - Sleepers Torment",
-                        "ref": "Fish/Sleepers Torment/"
+                        "ref": "Fish/Sleeper Shark/Sleepers Torment"
                     }
                 ],
                 "map_locations": [
@@ -1613,20 +1613,20 @@
                 ],
                 "sections": [
                     {
-                        "name": "Anchovy",
+                        "name": "Open Ocean - Anchovy",
                         "ref": "Fish/Anchovy/"
                     },
                     {
-                        "name": "Anchovy King",
-                        "ref": "Fish/Anchovy King/"
+                        "name": "Open Ocean - Anchovy King",
+                        "ref": "Fish/Anchovy/Anchovy King"
                     },
                     {
-                        "name": "Scarlet Prawn",
+                        "name": "Open Ocean - Scarlet Prawn",
                         "ref": "Fish/Scarlet Prawn/"
                     },
                     {
-                        "name": "Leeching Prawn",
-                        "ref": "Fish/Leeching Prawn/"
+                        "name": "Open Ocean - Leeching Prawn",
+                        "ref": "Fish/Scarlet Prawn/Leeching Prawn"
                     },
 
                     {
@@ -1635,7 +1635,7 @@
                     },
                     {
                         "name": "Stellar Bassin - Parhelion Jellyfish",
-                        "ref": "Fish/Parhelion Jellyfish/"
+                        "ref": "Fish/Aurora Jellyfish/Parhelion Jellyfish"
                     },
 
                     {
@@ -1644,7 +1644,7 @@
                     },
                     {
                         "name": "The Pale Reach - Craterous Seer",
-                        "ref": "Fish/Craterous Seer/"
+                        "ref": "Fish/Stargazer/Craterous Seer"
                     },
                     {
                         "name": "The Pale Reach - Colossal Squid",
@@ -1652,7 +1652,7 @@
                     },
                     {
                         "name": "The Pale Reach - Pale Grasper",
-                        "ref": "Fish/Pale Grasper/"
+                        "ref": "Fish/Colossal Squid/Pale Grasper"
                     }
                 ],
                 "map_locations": [
@@ -1680,11 +1680,11 @@
                     },
                     {
                         "name": "Fish - All-Seeing Cod",
-                        "ref": "Fish/All-Seeing Cod/"
+                        "ref": "Fish/Cod/All-Seeing Cod"
                     },
                     {
                         "name": "Fish - Anchovy King",
-                        "ref": "Fish/Anchovy King/"
+                        "ref": "Fish/Anchovy/Anchovy King"
                     },
                     {
                         "name": "Fish - Anchovy",
@@ -1696,7 +1696,7 @@
                     },
                     {
                         "name": "Fish - Anvilfish",
-                        "ref": "Fish/Anvilfish/"
+                        "ref": "Fish/Paddlefish/Anvilfish"
                     },
                     {
                         "name": "Fish - Arapaima",
@@ -1704,7 +1704,7 @@
                     },
                     {
                         "name": "Fish - Archons Burden",
-                        "ref": "Fish/Archons Burden/"
+                        "ref": "Fish/Oarfish/Archons Burden"
                     },
                     {
                         "name": "Fish - Armored Searobin",
@@ -1716,7 +1716,7 @@
                     },
                     {
                         "name": "Fish - Astral Icefish",
-                        "ref": "Fish/Astral Icefish/"
+                        "ref": "Fish/Icefish/Astral Icefish"
                     },
                     {
                         "name": "Fish - Aurora Jellyfish",
@@ -1724,11 +1724,11 @@
                     },
                     {
                         "name": "Fish - Axial Matron",
-                        "ref": "Fish/Axial Matron/"
+                        "ref": "Fish/Tullimonstrum/Axial Matron"
                     },
                     {
                         "name": "Fish - Barbed Eel",
-                        "ref": "Fish/Barbed Eel/"
+                        "ref": "Fish/Grey Eel/Barbed Eel"
                     },
                     {
                         "name": "Fish - Barracuda",
@@ -1740,15 +1740,15 @@
                     },
                     {
                         "name": "Fish - Beaked Moonfish",
-                        "ref": "Fish/Beaked Moonfish/"
+                        "ref": "Fish/Moonfish/Beaked Moonfish"
                     },
                     {
                         "name": "Fish - Bearded Mackerel",
-                        "ref": "Fish/Bearded Mackerel/"
+                        "ref": "Fish/Tiger Mackerel/Bearded Mackerel"
                     },
                     {
                         "name": "Fish - Bifurcated Gar",
-                        "ref": "Fish/Bifurcated Gar/"
+                        "ref": "Fish/Abyssal Gar/Bifurcated Gar"
                     },
                     {
                         "name": "Fish - Black Grouper",
@@ -1772,15 +1772,15 @@
                     },
                     {
                         "name": "Fish - Blistered Tarpon",
-                        "ref": "Fish/Blistered Tarpon/"
+                        "ref": "Fish/Tarpon/Blistered Tarpon"
                     },
                     {
                         "name": "Fish - Blood Snapper",
-                        "ref": "Fish/Blood Snapper/"
+                        "ref": "Fish/Red Snapper/Blood Snapper"
                     },
                     {
                         "name": "Fish - Bloodskin Shark",
-                        "ref": "Fish/Bloodskin Shark/"
+                        "ref": "Fish/Bronze Whaler/Bloodskin Shark"
                     },
                     {
                         "name": "Fish - Blue Mackerel",
@@ -1788,11 +1788,11 @@
                     },
                     {
                         "name": "Fish - Bony Wreckfish",
-                        "ref": "Fish/Bony Wreckfish/"
+                        "ref": "Fish/Wreckfish/Bony Wreckfish"
                     },
                     {
                         "name": "Fish - Boreal Shell",
-                        "ref": "Fish/Boreal Shell/"
+                        "ref": "Fish/Boreaspis/Boreal Shell"
                     },
                     {
                         "name": "Fish - Boreaspis",
@@ -1800,7 +1800,7 @@
                     },
                     {
                         "name": "Fish - Broken Arapaima",
-                        "ref": "Fish/Broken Arapaima/"
+                        "ref": "Fish/Arapaima/Broken Arapaima"
                     },
                     {
                         "name": "Fish - Bronze Whaler",
@@ -1808,27 +1808,27 @@
                     },
                     {
                         "name": "Fish - Brood Squid",
-                        "ref": "Fish/Brood Squid/"
+                        "ref": "Fish/Arrow Squid/Brood Squid"
                     },
                     {
                         "name": "Fish - Brutes Crux",
-                        "ref": "Fish/Brutes Crux/"
+                        "ref": "Fish/Goliath Tigerfish/Brutes Crux"
                     },
                     {
                         "name": "Fish - Bubbling Char",
-                        "ref": "Fish/Bubbling Char/"
+                        "ref": "Fish/Char/Bubbling Char"
                     },
                     {
                         "name": "Fish - Bulbous Toothfish",
-                        "ref": "Fish/Bulbous Toothfish/"
+                        "ref": "Fish/Toothfish/Bulbous Toothfish"
                     },
                     {
                         "name": "Fish - Bursting Anglerfish",
-                        "ref": "Fish/Bursting Anglerfish/"
+                        "ref": "Fish/Anglerfish/Bursting Anglerfish"
                     },
                     {
                         "name": "Fish - Calcified Snailfish",
-                        "ref": "Fish/Calcified Snailfish/"
+                        "ref": "Fish/Snailfish/Calcified Snailfish"
                     },
                     {
                         "name": "Fish - Catfish",
@@ -1840,19 +1840,19 @@
                     },
                     {
                         "name": "Fish - Charred Sunfish",
-                        "ref": "Fish/Charred Sunfish/"
+                        "ref": "Fish/Ocean Sunfish/Charred Sunfish"
                     },
                     {
                         "name": "Fish - Clawfin Gar",
-                        "ref": "Fish/Clawfin Gar/"
+                        "ref": "Fish/Gar/Clawfin Gar"
                     },
                     {
                         "name": "Fish - Cleft-mouth Shark",
-                        "ref": "Fish/Cleft-mouth Shark/"
+                        "ref": "Fish/Blacktip Reef Shark/Cleft-mouth Shark"
                     },
                     {
                         "name": "Fish - Clutching Nautilus",
-                        "ref": "Fish/Clutching Nautilus/"
+                        "ref": "Fish/Nautilus/Clutching Nautilus"
                     },
                     {
                         "name": "Fish - Cod",
@@ -1864,7 +1864,7 @@
                     },
                     {
                         "name": "Fish - Collapsed Viperfish",
-                        "ref": "Fish/Collapsed Viperfish/"
+                        "ref": "Fish/Viperfish/Collapsed Viperfish"
                     },
                     {
                         "name": "Fish - Colossal Squid",
@@ -1872,11 +1872,11 @@
                     },
                     {
                         "name": "Fish - Concertina Barracuda",
-                        "ref": "Fish/Concertina Barracuda/"
+                        "ref": "Fish/Barracuda/Concertina Barracuda"
                     },
                     {
                         "name": "Fish - Congealed Rattail",
-                        "ref": "Fish/Congealed Rattail/"
+                        "ref": "Fish/Rattail/Congealed Rattail"
                     },
                     {
                         "name": "Fish - Conger Eel",
@@ -1884,7 +1884,7 @@
                     },
                     {
                         "name": "Fish - Consumed Grouper",
-                        "ref": "Fish/Consumed Grouper/"
+                        "ref": "Fish/Coral Grouper/Consumed Grouper"
                     },
                     {
                         "name": "Fish - Coral Grouper",
@@ -1892,15 +1892,15 @@
                     },
                     {
                         "name": "Fish - Craterous Seer",
-                        "ref": "Fish/Craterous Seer/"
+                        "ref": "Fish/Stargazer/Craterous Seer"
                     },
                     {
                         "name": "Fish - Crawling Instar",
-                        "ref": "Fish/Crawling Instar/"
+                        "ref": "Fish/Opabinia/Crawling Instar"
                     },
                     {
                         "name": "Fish - Cursed Fangtooth",
-                        "ref": "Fish/Cursed Fangtooth/"
+                        "ref": "Fish/Fangtooth/Cursed Fangtooth"
                     },
                     {
                         "name": "Fish - Cusk Eel",
@@ -1908,19 +1908,19 @@
                     },
                     {
                         "name": "Fish - Cyclopean Flounder",
-                        "ref": "Fish/Cyclopean Flounder/"
+                        "ref": "Fish/Gulf Flounder/Cyclopean Flounder"
                     },
                     {
                         "name": "Fish - Decaying Blackmouth",
-                        "ref": "Fish/Decaying Blackmouth/"
+                        "ref": "Fish/Blackmouth Salmon/Decaying Blackmouth"
                     },
                     {
                         "name": "Fish - Decrepit Viperfish",
-                        "ref": "Fish/Decrepit Viperfish/"
+                        "ref": "Fish/Viperfish/Decrepit Viperfish"
                     },
                     {
                         "name": "Fish - Defaced Skate",
-                        "ref": "Fish/Defaced Skate/"
+                        "ref": "Fish/Pale Skate/Defaced Skate"
                     },
                     {
                         "name": "Fish - Devil Ray",
@@ -1928,7 +1928,7 @@
                     },
                     {
                         "name": "Fish - Drifting Chrysalis",
-                        "ref": "Fish/Drifting Chrysalis/"
+                        "ref": "Fish/Kerygmachela/Drifting Chrysalis"
                     },
                     {
                         "name": "Fish - Dunkleosteus",
@@ -1940,23 +1940,23 @@
                     },
                     {
                         "name": "Fish - Enthralled Stonefish",
-                        "ref": "Fish/Enthralled Stonefish/"
+                        "ref": "Fish/Stonefish/Enthralled Stonefish"
                     },
                     {
                         "name": "Fish - Entwined Mullet",
-                        "ref": "Fish/Entwined Mullet/"
+                        "ref": "Fish/Grey Mullet/Entwined Mullet"
                     },
                     {
                         "name": "Fish - Excoriated Fiend",
-                        "ref": "Fish/Excoriated Fiend/"
+                        "ref": "Fish/Dunkleosteus/Excoriated Fiend"
                     },
                     {
                         "name": "Fish - Famines End",
-                        "ref": "Fish/Famines End/"
+                        "ref": "Fish/Gulper Eel/Famines End"
                     },
                     {
                         "name": "Fish - Fanged Cod",
-                        "ref": "Fish/Fanged Cod/"
+                        "ref": "Fish/Cod/Fanged Cod"
                     },
                     {
                         "name": "Fish - Fangtooth",
@@ -1964,7 +1964,7 @@
                     },
                     {
                         "name": "Fish - Feral Lizardfish",
-                        "ref": "Fish/Feral Lizardfish/"
+                        "ref": "Fish/Lizardfish/Feral Lizardfish"
                     },
                     {
                         "name": "Fish - Firefly Squid",
@@ -1972,11 +1972,11 @@
                     },
                     {
                         "name": "Fish - Flayed Mackerel",
-                        "ref": "Fish/Flayed Mackerel/"
+                        "ref": "Fish/Tiger Mackerel/Flayed Mackerel"
                     },
                     {
                         "name": "Fish - Fractalline Icefish",
-                        "ref": "Fish/Fractalline Icefish/"
+                        "ref": "Fish/Icefish/Fractalline Icefish"
                     },
                     {
                         "name": "Fish - Frilled Shark",
@@ -1988,11 +1988,11 @@
                     },
                     {
                         "name": "Fish - Gazing Shark",
-                        "ref": "Fish/Gazing Shark/"
+                        "ref": "Fish/Hammerhead Shark/Gazing Shark"
                     },
                     {
                         "name": "Fish - Gelatinous Stonefish",
-                        "ref": "Fish/Gelatinous Stonefish/"
+                        "ref": "Fish/Stonefish/Gelatinous Stonefish"
                     },
                     {
                         "name": "Fish - Ghost Shark",
@@ -2008,11 +2008,11 @@
                     },
                     {
                         "name": "Fish - Glaring Sunfish",
-                        "ref": "Fish/Glaring Sunfish/"
+                        "ref": "Fish/Ocean Sunfish/Glaring Sunfish"
                     },
                     {
                         "name": "Fish - Gleaming Mullet",
-                        "ref": "Fish/Gleaming Mullet/"
+                        "ref": "Fish/Grey Mullet/Gleaming Mullet"
                     },
                     {
                         "name": "Fish - Glowing Octopus",
@@ -2020,7 +2020,7 @@
                     },
                     {
                         "name": "Fish - Gnashing Perch",
-                        "ref": "Fish/Gnashing Perch/"
+                        "ref": "Fish/Oceanic Perch/Gnashing Perch"
                     },
                     {
                         "name": "Fish - Goblin Shark",
@@ -2040,15 +2040,15 @@
                     },
                     {
                         "name": "Fish - Grinning Gar",
-                        "ref": "Fish/Grinning Gar/"
+                        "ref": "Fish/Gar/Grinning Gar"
                     },
                     {
                         "name": "Fish - Grisly Shark",
-                        "ref": "Fish/Grisly Shark/"
+                        "ref": "Fish/Goblin Shark/Grisly Shark"
                     },
                     {
                         "name": "Fish - Grotesque Mackerel",
-                        "ref": "Fish/Grotesque Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Grotesque Mackerel"
                     },
                     {
                         "name": "Fish - Gulf Flounder",
@@ -2064,15 +2064,15 @@
                     },
                     {
                         "name": "Fish - Hinged Wolffish",
-                        "ref": "Fish/Hinged Wolffish/"
+                        "ref": "Fish/Wolffish/Hinged Wolffish"
                     },
                     {
                         "name": "Fish - Hooked Sailfish",
-                        "ref": "Fish/Hooked Sailfish/"
+                        "ref": "Fish/Sailfish/Hooked Sailfish"
                     },
                     {
                         "name": "Fish - Host Eel",
-                        "ref": "Fish/Host Eel/"
+                        "ref": "Fish/Grey Eel/Host Eel"
                     },
                     {
                         "name": "Fish - Icefish",
@@ -2080,11 +2080,11 @@
                     },
                     {
                         "name": "Fish - Infernal Eel",
-                        "ref": "Fish/Infernal Eel/"
+                        "ref": "Fish/Cusk Eel/Infernal Eel"
                     },
                     {
                         "name": "Fish - Ivory Impaler",
-                        "ref": "Fish/Ivory Impaler/"
+                        "ref": "Fish/Swordfish/Ivory Impaler"
                     },
                     {
                         "name": "Fish - Kerygmachela",
@@ -2096,11 +2096,11 @@
                     },
                     {
                         "name": "Fish - Latching Snapper",
-                        "ref": "Fish/Latching Snapper/"
+                        "ref": "Fish/Red Snapper/Latching Snapper"
                     },
                     {
                         "name": "Fish - Leeching Prawn",
-                        "ref": "Fish/Leeching Prawn/"
+                        "ref": "Fish/Scarlet Prawn/Leeching Prawn"
                     },
                     {
                         "name": "Fish - Lizardfish",
@@ -2116,7 +2116,7 @@
                     },
                     {
                         "name": "Fish - Lumpy Mackerel",
-                        "ref": "Fish/Lumpy Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Lumpy Mackerel"
                     },
                     {
                         "name": "Fish - Mahi Mahi",
@@ -2124,11 +2124,11 @@
                     },
                     {
                         "name": "Fish - Many-Eyed Mackerel",
-                        "ref": "Fish/Many-Eyed Mackerel/"
+                        "ref": "Fish/Blue Mackerel/Many-Eyed Mackerel"
                     },
                     {
                         "name": "Fish - Medusa Octopus",
-                        "ref": "Fish/Medusa Octopus/"
+                        "ref": "Fish/Glowing Octopus/Medusa Octopus"
                     },
                     {
                         "name": "Fish - Moonfish",
@@ -2140,7 +2140,7 @@
                     },
                     {
                         "name": "Fish - Nightwing Catfish",
-                        "ref": "Fish/Nightwing Catfish/"
+                        "ref": "Fish/Catfish/Nightwing Catfish"
                     },
                     {
                         "name": "Fish - Oarfish",
@@ -2160,7 +2160,7 @@
                     },
                     {
                         "name": "Fish - Ossified Searobin",
-                        "ref": "Fish/Ossified Searobin/"
+                        "ref": "Fish/Armored Searobin/Ossified Searobin"
                     },
                     {
                         "name": "Fish - Osteostracan",
@@ -2172,7 +2172,7 @@
                     },
                     {
                         "name": "Fish - Pale Grasper",
-                        "ref": "Fish/Pale Grasper/"
+                        "ref": "Fish/Colossal Squid/Pale Grasper"
                     },
                     {
                         "name": "Fish - Pale Skate",
@@ -2180,31 +2180,31 @@
                     },
                     {
                         "name": "Fish - Parhelion Jellyfish",
-                        "ref": "Fish/Parhelion Jellyfish/"
+                        "ref": "Fish/Aurora Jellyfish/Parhelion Jellyfish"
                     },
                     {
                         "name": "Fish - Perished Loosejaw",
-                        "ref": "Fish/Perished Loosejaw/"
+                        "ref": "Fish/Loosejaw/Perished Loosejaw"
                     },
                     {
                         "name": "Fish - Plated Barbjaw",
-                        "ref": "Fish/Plated Barbjaw/"
+                        "ref": "Fish/Sawfish/Plated Barbjaw"
                     },
                     {
                         "name": "Fish - Plated Osteostracan",
-                        "ref": "Fish/Plated Osteostracan/"
+                        "ref": "Fish/Osteostracan/Plated Osteostracan"
                     },
                     {
                         "name": "Fish - Primordial Shadow",
-                        "ref": "Fish/Primordial Shadow/"
+                        "ref": "Fish/Xiphactinus/Primordial Shadow"
                     },
                     {
                         "name": "Fish - Radiant Squid",
-                        "ref": "Fish/Radiant Squid/"
+                        "ref": "Fish/Firefly Squid/Radiant Squid"
                     },
                     {
                         "name": "Fish - Rapt Shark",
-                        "ref": "Fish/Rapt Shark/"
+                        "ref": "Fish/Ghost Shark/Rapt Shark"
                     },
                     {
                         "name": "Fish - Rattail",
@@ -2212,7 +2212,7 @@
                     },
                     {
                         "name": "Fish - Razormouth Tuna",
-                        "ref": "Fish/Razormouth Tuna/"
+                        "ref": "Fish/Blackfin Tuna/Razormouth Tuna"
                     },
                     {
                         "name": "Fish - Red Snapper",
@@ -2220,11 +2220,11 @@
                     },
                     {
                         "name": "Fish - Riddled Flounder",
-                        "ref": "Fish/Riddled Flounder/"
+                        "ref": "Fish/Gulf Flounder/Riddled Flounder"
                     },
                     {
                         "name": "Fish - Ruptured Vessel",
-                        "ref": "Fish/Ruptured Vessel/"
+                        "ref": "Fish/Giant Amphipod/Ruptured Vessel"
                     },
                     {
                         "name": "Fish - Sailfish",
@@ -2232,15 +2232,15 @@
                     },
                     {
                         "name": "Fish - Sallow Sailfish",
-                        "ref": "Fish/Sallow Sailfish/"
+                        "ref": "Fish/Sailfish/Sallow Sailfish"
                     },
                     {
                         "name": "Fish - Sanguine Shark",
-                        "ref": "Fish/Sanguine Shark/"
+                        "ref": "Fish/Eagle Shark/Sanguine Shark"
                     },
                     {
                         "name": "Fish - Savage Barracuda",
-                        "ref": "Fish/Savage Barracuda/"
+                        "ref": "Fish/Barracuda/Savage Barracuda"
                     },
                     {
                         "name": "Fish - Sawfish",
@@ -2252,11 +2252,11 @@
                     },
                     {
                         "name": "Fish - Scouring Bass",
-                        "ref": "Fish/Scouring Bass/"
+                        "ref": "Fish/Black Sea Bass/Scouring Bass"
                     },
                     {
                         "name": "Fish - Seizing Snailfish",
-                        "ref": "Fish/Seizing Snailfish/"
+                        "ref": "Fish/Snailfish/Seizing Snailfish"
                     },
                     {
                         "name": "Fish - Sergeant Fish",
@@ -2264,27 +2264,27 @@
                     },
                     {
                         "name": "Fish - Serpentine Mackerel",
-                        "ref": "Fish/Serpentine Mackerel/"
+                        "ref": "Fish/Snake Mackerel/Serpentine Mackerel"
                     },
                     {
                         "name": "Fish - Shapers Prime",
-                        "ref": "Fish/Shapers Prime/"
+                        "ref": "Fish/Coelacanth/Shapers Prime"
                     },
                     {
                         "name": "Fish - Shard Ray",
-                        "ref": "Fish/Shard Ray/"
+                        "ref": "Fish/Stingray/Shard Ray"
                     },
                     {
                         "name": "Fish - Shattered Wreckfish",
-                        "ref": "Fish/Shattered Wreckfish/"
+                        "ref": "Fish/Wreckfish/Shattered Wreckfish"
                     },
                     {
                         "name": "Fish - Silvering Lancetfish",
-                        "ref": "Fish/Silvering Lancetfish/"
+                        "ref": "Fish/Lancetfish/Silvering Lancetfish"
                     },
                     {
                         "name": "Fish - Skeletal Moonfish",
-                        "ref": "Fish/Skeletal Moonfish/"
+                        "ref": "Fish/Moonfish/Skeletal Moonfish"
                     },
                     {
                         "name": "Fish - Sleeper Shark",
@@ -2292,11 +2292,11 @@
                     },
                     {
                         "name": "Fish - Sleepers Torment",
-                        "ref": "Fish/Sleepers Torment/"
+                        "ref": "Fish/Sleeper Shark/Sleepers Torment"
                     },
                     {
                         "name": "Fish - Snag Squid",
-                        "ref": "Fish/Snag Squid/"
+                        "ref": "Fish/Arrow Squid/Snag Squid"
                     },
                     {
                         "name": "Fish - Snailfish",
@@ -2312,11 +2312,11 @@
                     },
                     {
                         "name": "Fish - Sprouting Eel",
-                        "ref": "Fish/Sprouting Eel/"
+                        "ref": "Fish/Conger Eel/Sprouting Eel"
                     },
                     {
                         "name": "Fish - Stalking Spiderfish",
-                        "ref": "Fish/Stalking Spiderfish/"
+                        "ref": "Fish/Tripod Spiderfish/Stalking Spiderfish"
                     },
                     {
                         "name": "Fish - Stargazer",
@@ -2344,15 +2344,15 @@
                     },
                     {
                         "name": "Fish - Tattered Mackerel",
-                        "ref": "Fish/Tattered Mackerel/"
+                        "ref": "Fish/Snake Mackerel/Tattered Mackerel"
                     },
                     {
                         "name": "Fish - Thawed Icefish",
-                        "ref": "Fish/Thawed Icefish/"
+                        "ref": "Fish/Icefish/Thawed Icefish"
                     },
                     {
                         "name": "Fish - Three-Headed Cod",
-                        "ref": "Fish/Three-Headed Cod/"
+                        "ref": "Fish/Cod/Three-Headed Cod"
                     },
                     {
                         "name": "Fish - Tiger Mackerel",
@@ -2364,7 +2364,7 @@
                     },
                     {
                         "name": "Fish - Translucent Sturgeon",
-                        "ref": "Fish/Translucent Sturgeon/"
+                        "ref": "Fish/Sturgeon/Translucent Sturgeon"
                     },
                     {
                         "name": "Fish - Tripod Spiderfish",
@@ -2376,27 +2376,27 @@
                     },
                     {
                         "name": "Fish - Tusked Grouper",
-                        "ref": "Fish/Tusked Grouper/"
+                        "ref": "Fish/Black Grouper/Tusked Grouper"
                     },
                     {
                         "name": "Fish - Twinned Eels",
-                        "ref": "Fish/Twinned Eels/"
+                        "ref": "Fish/Longfin Eel/Twinned Eels"
                     },
                     {
                         "name": "Fish - Twisted Shark",
-                        "ref": "Fish/Twisted Shark/"
+                        "ref": "Fish/Frilled Shark/Twisted Shark"
                     },
                     {
                         "name": "Fish - Untouchable Wyrmfish",
-                        "ref": "Fish/Untouchable Wyrmfish/"
+                        "ref": "Fish/Giant Dragonfish/Untouchable Wyrmfish"
                     },
                     {
                         "name": "Fish - Unveiled Vetulicolia",
-                        "ref": "Fish/Unveiled Vetulicolia/"
+                        "ref": "Fish/Vetulicolia/Unveiled Vetulicolia"
                     },
                     {
                         "name": "Fish - Vagrant Sollasina",
-                        "ref": "Fish/Vagrant Sollasina/"
+                        "ref": "Fish/Sollasina/Vagrant Sollasina"
                     },
                     {
                         "name": "Fish - Vetulicolia",
@@ -2408,19 +2408,19 @@
                     },
                     {
                         "name": "Fish - Voideye",
-                        "ref": "Fish/Voideye/"
+                        "ref": "Fish/Barreleye/Voideye"
                     },
                     {
                         "name": "Fish - Voltaic Grouper",
-                        "ref": "Fish/Voltaic Grouper/"
+                        "ref": "Fish/Black Grouper/Voltaic Grouper"
                     },
                     {
                         "name": "Fish - Vortex Interloper",
-                        "ref": "Fish/Vortex Interloper/"
+                        "ref": "Fish/Sergeant Fish/Vortex Interloper"
                     },
                     {
                         "name": "Fish - Withered Ray",
-                        "ref": "Fish/Withered Ray/"
+                        "ref": "Fish/Devil Ray/Withered Ray"
                     },
                     {
                         "name": "Fish - Wolffish",
@@ -2432,7 +2432,7 @@
                     },
                     {
                         "name": "Fish - Xeno Xeno",
-                        "ref": "Fish/Xeno Xeno/"
+                        "ref": "Fish/Mahi Mahi/Xeno Xeno"
                     },
                     {
                         "name": "Fish - Xiphactinus",
@@ -2464,7 +2464,7 @@
                     },
                     {
                         "name": "Crab - Cerebral Crab",
-                        "ref": "Fish/Cerebral Crab/"
+                        "ref": "Fish/Common Crab/Cerebral Crab"
                     },
                     {
                         "name": "Crab - Fiddler Crab",
@@ -2472,7 +2472,7 @@
                     },
                     {
                         "name": "Crab - Malignant Pincer",
-                        "ref": "Fish/Malignant Pincer/"
+                        "ref": "Fish/Fiddler Crab/Malignant Pincer"
                     },
                     {
                         "name": "Crab - Sea Cucumber",
@@ -2480,7 +2480,7 @@
                     },
                     {
                         "name": "Crab - Inverted Husk",
-                        "ref": "Fish/Inverted Husk/"
+                        "ref": "Fish/Sea Cucumber/Inverted Husk"
                     },
 
                     {
@@ -2489,7 +2489,7 @@
                     },
                     {
                         "name": "Crab - Splintered Crab",
-                        "ref": "Fish/Splintered Crab/"
+                        "ref": "Fish/Rock Crab/Splintered Crab"
                     },
                     {
                         "name": "Crab - Decorator Crab",
@@ -2497,7 +2497,7 @@
                     },
                     {
                         "name": "Crab - Cortex Decorator",
-                        "ref": "Fish/Cortex Decorator/"
+                        "ref": "Fish/Decorator Crab/Cortex Decorator"
                     },
                     {
                         "name": "Crab - Trilobite",
@@ -2505,7 +2505,7 @@
                     },
                     {
                         "name": "Crab - Cystic Trilobite",
-                        "ref": "Fish/Cystic Trilobite/"
+                        "ref": "Fish/Trilobite/Cystic Trilobite"
                     },
 
                     {
@@ -2514,7 +2514,7 @@
                     },
                     {
                         "name": "Crab - Crown of Nadir",
-                        "ref": "Fish/Crown of Nadir/"
+                        "ref": "Fish/Crown of Thorns/Crown of Nadir"
                     },
                     {
                         "name": "Crab - Blue Crab",
@@ -2522,7 +2522,7 @@
                     },
                     {
                         "name": "Crab - Entangled Crab",
-                        "ref": "Fish/Entangled Crab/"
+                        "ref": "Fish/Blue Crab/Entangled Crab"
                     },
                     {
                         "name": "Crab - Spiny Lobster",
@@ -2530,7 +2530,7 @@
                     },
                     {
                         "name": "Crab - Imperious Lobster",
-                        "ref": "Fish/Imperious Lobster/"
+                        "ref": "Fish/Spiny Lobster/Imperious Lobster"
                     },
                     {
                         "name": "Crab - Sea Slug",
@@ -2538,7 +2538,7 @@
                     },
                     {
                         "name": "Crab - Mimic Slug",
-                        "ref": "Fish/Mimic Slug/"
+                        "ref": "Fish/Sea Slug/Mimic Slug"
                     },
 
                     {
@@ -2547,7 +2547,7 @@
                     },
                     {
                         "name": "Crab - Effigy Crab",
-                        "ref": "Fish/Effigy Crab/"
+                        "ref": "Fish/Horseshoe Crab/Effigy Crab"
                     },
                     {
                         "name": "Crab - Giant Mud Crab",
@@ -2555,7 +2555,7 @@
                     },
                     {
                         "name": "Crab - Mire Screecher",
-                        "ref": "Fish/Mire Screecher/"
+                        "ref": "Fish/Giant Mud Crab/Mire Screecher"
                     },
                     {
                         "name": "Crab - Nipponites",
@@ -2563,7 +2563,7 @@
                     },
                     {
                         "name": "Crab - Wretched Nipper",
-                        "ref": "Fish/Wretched Nipper/"
+                        "ref": "Fish/Nipponites/Wretched Nipper"
                     },
 
                     {
@@ -2572,7 +2572,7 @@
                     },
                     {
                         "name": "Crab - Grasping Snail",
-                        "ref": "Fish/Grasping Snail/"
+                        "ref": "Fish/Volcano Snail/Grasping Snail"
                     },
                     {
                         "name": "Crab - Squat Lobster",
@@ -2580,7 +2580,7 @@
                     },
                     {
                         "name": "Crab - Sable Reacher",
-                        "ref": "Fish/Sable Reacher/"
+                        "ref": "Fish/Squat Lobster/Sable Reacher"
                     },
                     {
                         "name": "Crab - Spider Crab",
@@ -2588,7 +2588,7 @@
                     },
                     {
                         "name": "Crab - Umbral Puppet",
-                        "ref": "Fish/Umbral Puppet/"
+                        "ref": "Fish/Spider Crab/Umbral Puppet"
                     },
                     {
                         "name": "Crab - Sea Scorpion",
@@ -2596,7 +2596,7 @@
                     },
                     {
                         "name": "Crab - Erupting Scorpion",
-                        "ref": "Fish/Erupting Scorpion/"
+                        "ref": "Fish/Sea Scorpion/Erupting Scorpion"
                     },
 
                     {
@@ -2605,7 +2605,7 @@
                     },
                     {
                         "name": "Crab - Fallen Stars",
-                        "ref": "Fish/Fallen Stars/"
+                        "ref": "Fish/Sea Stars/Fallen Stars"
                     },
                     {
                         "name": "Crab - King Crab",
@@ -2613,7 +2613,7 @@
                     },
                     {
                         "name": "Crab - Kings Wreath",
-                        "ref": "Fish/Kings Wreath/"
+                        "ref": "Fish/King Crab/Kings Wreath"
                     }
                 ],
                 "map_locations": [
