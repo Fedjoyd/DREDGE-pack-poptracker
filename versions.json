@@ -1,6 +1,16 @@
 {
 	"versions": [
 		{
+			"package_version": "1.2.6",
+			"download_url": "https://github.com/Fedjoyd/DREDGE-pack-poptracker/releases/download/v1.2.6/DREDGE-Pack.zip",
+			"sha256": "ee633989c1b2a07f51234b6610c1ab7fe252e691401a8103b668cd8ff15f19a1",
+			"changelog": [
+				"- Add dredge crane logic",
+				"- Fix Location not checking",
+				"- Fix some position (in progress need more test)"
+			]
+		},
+		{
 			"package_version": "1.2.4",
 			"download_url": "https://github.com/Fedjoyd/DREDGE-pack-poptracker/releases/download/v1.2.4/DREDGE-Pack.zip",
 			"sha256": "22287c515e78e39e3885a5704b6050ecdc17bfc94b575c6587b5e1f5568fa00b",
