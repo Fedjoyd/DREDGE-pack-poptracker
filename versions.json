@@ -1,6 +1,14 @@
 {
 	"versions": [
 		{
+			"package_version": "1.2.4",
+			"download_url": "https://github.com/Fedjoyd/DREDGE-pack-poptracker/releases/download/v1.2.4/DREDGE-Pack.zip",
+			"sha256": "22287c515e78e39e3885a5704b6050ecdc17bfc94b575c6587b5e1f5568fa00b",
+			"changelog": [
+				"Reworking fish and crab Aberration in Fish.json"
+			]
+		},
+		{
 			"package_version": "1.2.1",
 			"download_url": "https://github.com/Fedjoyd/DREDGE-pack-poptracker/releases/download/v1.2.1/DREDGE-Pack.zip",
 			"sha256": "add4e3929019ace4abc13a9e5fd0cbc28d55c814b27624777973200cc3f0b6f3",
