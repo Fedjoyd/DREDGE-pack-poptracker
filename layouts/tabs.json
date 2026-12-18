@@ -64,6 +64,41 @@
                         "Pale Reach"
                     ]
                 }
+            },
+            {
+                "title": "Pursuit",
+                "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                        {
+                            "title": "main",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Pursuit Main"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Pale Reach",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Pursuit Pale Reach"
+                                ]
+                            }
+                        },
+                        {
+                            "title": "Iron Rig",
+                            "content": {
+                                "type": "map",
+                                "maps": [
+                                    "Pursuit Iron Rig"
+                                ]
+                            }
+                        }
+                    ]
+                }
             }
         ]
     },

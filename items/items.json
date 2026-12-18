@@ -96,14 +96,6 @@
         "codes": "emeraldearrings"
     },
     {
-        "name": "complexcrabpotresearched",
-        "type": "toggle",
-        "img": "images/items/complexcrabpotresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "complexcrabpotresearched"
-    },
-    {
         "name": "flexiblefishingpole",
         "type": "toggle",
         "img": "images/items/flexiblefishingpole.png",
@@ -318,14 +310,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "sturgeon"
-    },
-    {
-        "name": "hydraulicrodresearched",
-        "type": "toggle",
-        "img": "images/items/hydraulicrodresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "hydraulicrodresearched"
     },
     {
         "name": "correctengineoperation",
@@ -568,14 +552,6 @@
         "codes": "bookofastralsymbols"
     },
     {
-        "name": "flexiblefishingpoleresearched",
-        "type": "toggle",
-        "img": "images/items/flexiblefishingpoleresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "flexiblefishingpoleresearched"
-    },
-    {
         "name": "bluemackerel",
         "type": "toggle",
         "img": "images/items/bluemackerel.png",
@@ -774,14 +750,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "tigermackerel"
-    },
-    {
-        "name": "twinjetdriveengineresearched",
-        "type": "toggle",
-        "img": "images/items/twinjetdriveengineresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "twinjetdriveengineresearched"
     },
     {
         "name": "faminesend",
@@ -990,14 +958,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "perishedloosejaw"
-    },
-    {
-        "name": "hardycrabpotresearched",
-        "type": "toggle",
-        "img": "images/items/hardycrabpotresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "hardycrabpotresearched"
     },
     {
         "name": "artofthesilvertongue",
@@ -1704,14 +1664,6 @@
         "codes": "temperedmeshnet"
     },
     {
-        "name": "largetrawlnetresearched",
-        "type": "toggle",
-        "img": "images/items/largetrawlnetresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "largetrawlnetresearched"
-    },
-    {
         "name": "goblinshark",
         "type": "toggle",
         "img": "images/items/goblinshark.png",
@@ -1768,14 +1720,6 @@
         "codes": "silvertrinket"
     },
     {
-        "name": "bottomlesslinesresearched",
-        "type": "toggle",
-        "img": "images/items/bottomlesslinesresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bottomlesslinesresearched"
-    },
-    {
         "name": "trilobite",
         "type": "toggle",
         "img": "images/items/trilobite.png",
@@ -1798,14 +1742,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "pearlearrings"
-    },
-    {
-        "name": "efficientcrabpotresearched",
-        "type": "toggle",
-        "img": "images/items/efficientcrabpotresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "efficientcrabpotresearched"
     },
     {
         "name": "infusedrod",
@@ -1854,14 +1790,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "bloodskinshark"
-    },
-    {
-        "name": "twinpropengineresearched",
-        "type": "toggle",
-        "img": "images/items/twinpropengineresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "twinpropengineresearched"
     },
     {
         "name": "nauticalengineering",
@@ -1968,14 +1896,6 @@
         "codes": "fallenstars"
     },
     {
-        "name": "refinedoutboardengineresearched",
-        "type": "toggle",
-        "img": "images/items/refinedoutboardengineresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "refinedoutboardengineresearched"
-    },
-    {
         "name": "all-seeingcod",
         "type": "toggle",
         "img": "images/items/all-seeingcod.png",
@@ -2030,14 +1950,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "astralicefish"
-    },
-    {
-        "name": "largecrabpotresearched",
-        "type": "toggle",
-        "img": "images/items/largecrabpotresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "largecrabpotresearched"
     },
     {
         "name": "cursedfangtooth",
@@ -2128,14 +2040,6 @@
         "codes": "grislyshark"
     },
     {
-        "name": "heat-resistantlineresearched",
-        "type": "toggle",
-        "img": "images/items/heat-resistantlineresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "heat-resistantlineresearched"
-    },
-    {
         "name": "barbedicerod",
         "type": "toggle",
         "img": "images/items/barbedicerod.png",
@@ -2200,14 +2104,6 @@
         "codes": "massivecrabpot"
     },
     {
-        "name": "anti-tanglelineresearched",
-        "type": "toggle",
-        "img": "images/items/anti-tanglelineresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "anti-tanglelineresearched"
-    },
-    {
         "name": "blisteredtarpon",
         "type": "toggle",
         "img": "images/items/blisteredtarpon.png",
@@ -2262,14 +2158,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "sustainablefishing"
-    },
-    {
-        "name": "improvedoutboardengineresearched",
-        "type": "toggle",
-        "img": "images/items/improvedoutboardengineresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "improvedoutboardengineresearched"
     },
     {
         "name": "devilray",
@@ -2520,14 +2408,6 @@
         "codes": "bagofdoubloons"
     },
     {
-        "name": "versatilerodresearched",
-        "type": "toggle",
-        "img": "images/items/versatilerodresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "versatilerodresearched"
-    },
-    {
         "name": "bronzewhaler",
         "type": "toggle",
         "img": "images/items/bronzewhaler.png",
@@ -2590,22 +2470,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "rockcrab"
-    },
-    {
-        "name": "arterialengine",
-        "type": "toggle",
-        "img": "images/items/arterialengine.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "arterialengine"
-    },
-    {
-        "name": "massivecrabpotresearched",
-        "type": "toggle",
-        "img": "images/items/massivecrabpotresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "massivecrabpotresearched"
     },
     {
         "name": "metalscraps",
@@ -2784,14 +2648,6 @@
         "codes": "reinforcedcrabpot"
     },
     {
-        "name": "improvedtrawlnetresearched",
-        "type": "toggle",
-        "img": "images/items/improvedtrawlnetresearched.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "improvedtrawlnetresearched"
-    },
-    {
         "name": "cortexdecorator",
         "type": "toggle",
         "img": "images/items/cortexdecorator.png",
@@ -2846,5 +2702,512 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "update"
+    },
+    {
+        "name": "crackedbulb",
+        "type": "toggle",
+        "img": "images/items/crackedbulb.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crackedbulb"
+    },
+    {
+        "name": "cloudylens",
+        "type": "toggle",
+        "img": "images/items/cloudylens.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cloudylens"
+    },
+    {
+        "name": "halogenspotlight",
+        "type": "toggle",
+        "img": "images/items/halogenspotlight.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "halogenspotlight"
+    },
+    {
+        "name": "tungstenfloodlight",
+        "type": "toggle",
+        "img": "images/items/tungstenfloodlight.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tungstenfloodlight"
+    },
+    {
+        "name": "incandescentarray",
+        "type": "toggle",
+        "img": "images/items/incandescentarray.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "incandescentarray"
+    },
+    {
+        "name": "flameofthesky",
+        "type": "toggle",
+        "img": "images/items/flameofthesky.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "flameofthesky"
+    },
+
+    {
+        "name": "thebuilder",
+        "type": "toggle",
+        "img": "images/items/thebuilder.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "thebuilder"
+    },
+
+    {
+        "name": "galecliffsfishinglicense",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "galecliffsfishinglicense"
+    },
+    {
+        "name": "stellarbasinfishinglicense",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stellarbasinfishinglicense"
+    },
+    {
+        "name": "twistedstrandfishinglicense",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "twistedstrandfishinglicense"
+    },
+    {
+        "name": "devilsspinefishinglicense",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "devilsspinefishinglicense"
+    },
+    {
+        "name": "openoceanfishinglicense",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "openoceanfishinglicense"
+    },
+    {
+        "name": "palereachfishinglicense",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "palereachfishinglicense"
+    },
+
+    {
+        "name": "thewindwardlitany",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "thewindwardlitany"
+    },
+    {
+        "name": "theastraltestament",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "theastraltestament"
+    },
+    {
+        "name": "themangrovecanticle",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "themangrovecanticle"
+    },
+    {
+        "name": "thecindergospel",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "thecindergospel"
+    },
+    {
+        "name": "thepelagicpsalm",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "thepelagicpsalm"
+    },
+    {
+        "name": "therimeboundchronicle",
+        "type": "toggle",
+        "img": "images/items/scroll.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "therimeboundchronicle"
+    },
+
+    {
+        "name": "progressiveaberrationchance",
+        "type": "consumable",
+        "img": "images/items/progressiveaberrationchance.png",
+        "min_quantity": 0,
+        "max_quantity": 20,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressiveaberrationchance"
+    },
+    {
+        "name": "guaranteedaberrations",
+        "type": "toggle",
+        "img": "images/items/guaranteedaberrations.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "guaranteedaberrations"
+    },
+
+    {
+        "name": "damagingeventtrap",
+        "type": "consumable",
+        "img": "images/items/damagingeventtrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "damagingeventtrap"
+    },
+    {
+        "name": "scaryeventtrap",
+        "type": "consumable",
+        "img": "images/items/scaryeventtrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "scaryeventtrap"
+    },
+    {
+        "name": "moneylosstrap",
+        "type": "consumable",
+        "img": "images/items/moneylosstrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "moneylosstrap"
+    },
+    {
+        "name": "teleporttrap",
+        "type": "consumable",
+        "img": "images/items/teleporttrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "teleporttrap"
+    },
+    {
+        "name": "panictrap",
+        "type": "consumable",
+        "img": "images/items/panictrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "panictrap"
+    },
+    {
+        "name": "hulldamagetrap",
+        "type": "consumable",
+        "img": "images/items/hulldamagetrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "hulldamagetrap"
+    },
+    {
+        "name": "enginedamagetrap",
+        "type": "consumable",
+        "img": "images/items/enginedamagetrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "enginedamagetrap"
+    },
+    {
+        "name": "nightfalltrap",
+        "type": "consumable",
+        "img": "images/items/nightfalltrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "nightfalltrap"
+    },
+    {
+        "name": "rottrap",
+        "type": "consumable",
+        "img": "images/items/rottrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "rottrap"
+    },
+    {
+        "name": "slowtrap",
+        "type": "consumable",
+        "img": "images/items/slowtrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "slowtrap"
+    },
+    {
+        "name": "lightsouttrap",
+        "type": "consumable",
+        "img": "images/items/lightsouttrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "lightsouttrap"
+    },
+    {
+        "name": "cargoscrambletrap",
+        "type": "consumable",
+        "img": "images/items/cargoscrambletrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "cargoscrambletrap"
+    },
+    {
+        "name": "reversecontrolstrap",
+        "type": "consumable",
+        "img": "images/items/reversecontrolstrap.png",
+        "min_quantity": 0,
+        "max_quantity": -1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "reversecontrolstrap"
+    },
+
+    {
+        "name": "haste",
+        "type": "toggle",
+        "img": "images/items/haste.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "haste"
+    },
+    {
+        "name": "manifest",
+        "type": "toggle",
+        "img": "images/items/manifest.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "manifest"
+    },
+    {
+        "name": "banish",
+        "type": "toggle",
+        "img": "images/items/banish.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "banish"
+    },
+    {
+        "name": "atrophy",
+        "type": "toggle",
+        "img": "images/items/atrophy.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "atrophy"
+    },
+
+    {
+        "name": "bronzebeltbuckle",
+        "type": "toggle",
+        "img": "images/items/bronzebeltbuckle.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bronzebeltbuckle"
+    },
+    {
+        "name": "dogtags",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": false,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "dogtags stage 0",
+                "inherit_codes": false,
+                "img": "/images/items/dogtags_0.png",
+                "codes": "dogtags, dogtags_stage0"
+            },
+            {
+                "name": "dogtags stage 1",
+                "inherit_codes": false,
+                "img": "/images/items/dogtags_1.png",
+                "codes": "dogtags_stage1"
+            },
+            {
+                "name": "dogtags stage 2",
+                "inherit_codes": true,
+                "img": "/images/items/dogtags_2.png",
+                "codes": "dogtags_stage2"
+            },
+            {
+                "name": "dogtags stage 3",
+                "inherit_codes": true,
+                "img": "/images/items/dogtags_3.png",
+                "codes": "dogtags_stage3"
+            }
+        ]
+    },
+    {
+        "name": "mortarframe",
+        "type": "toggle",
+        "img": "images/items/mortarframe.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mortarframe"
+    },
+    {
+        "name": "mortarbarrel",
+        "type": "toggle",
+        "img": "images/items/mortarbarrel.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mortarbarrel"
+    },
+    {
+        "name": "familycrest",
+        "type": "toggle",
+        "img": "images/items/familycrest.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "familycrest"
+    },
+    {
+        "name": "stonetablet1",
+        "type": "toggle",
+        "img": "images/items/stonetablet1.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stonetablet1"
+    },
+    {
+        "name": "stonetablet2",
+        "type": "toggle",
+        "img": "images/items/stonetablet2.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stonetablet2"
+    },
+    {
+        "name": "stonetablet3",
+        "type": "toggle",
+        "img": "images/items/stonetablet3.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stonetablet3"
+    },
+    {
+        "name": "iceaxe",
+        "type": "consumable",
+        "img": "images/items/iceaxe.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "iceaxe"
+    },
+    {
+        "name": "aurousanchor",
+        "type": "toggle",
+        "img": "images/items/aurousanchor.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "aurousanchor"
     }
 ]

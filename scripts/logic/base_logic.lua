@@ -8,7 +8,7 @@
 -- ^$CoastalRods
 function CoastalRods()
     return AccessibilityLevel.Normal
-    --return ANY("startinggear-basicfishingpole", "flexiblefishingpole", "flexiblefishingpoleresearched", "versatilerod", "harvestingplatform", "sinewspindle", InfusedCoastalRods())
+    --return ANY("startinggear-basicfishingpole", "flexiblefishingpole", "versatilerod", "harvestingplatform", "sinewspindle", InfusedCoastalRods())
 end
 
 -- ^$InfusedCoastalRods
@@ -23,7 +23,7 @@ end
 
 -- ^$CoastalNetsOnly
 function CoastalNetsOnly()
-    return ANY("basictrawlnet", "improvedtrawlnet", "improvedtrawlnetresearched", "temperedmeshnet", "largetrawlnet", "largetrawlnetresearched", "heavy-dutytrawlnet", "radianttrawlnet")
+    return ANY("basictrawlnet", "improvedtrawlnet", "temperedmeshnet", "largetrawlnet", "heavy-dutytrawlnet", "radianttrawlnet")
 end
 
 -- //------------------------------------------------//
@@ -31,7 +31,7 @@ end
 
 -- ^$ShallowRods
 function ShallowRods()
-    return ANY("simpleskimmer", "weightedline", "flexiblefishingpole", "flexiblefishingpoleresearched", "heat-resistantline", "heat-resistantlineresearched", "versatilerod", "versatilerodresearched", "harvestingplatform", "sinewspindle", "tendonrod", InfusedShallowRods())
+    return ANY("simpleskimmer", "weightedline", "flexiblefishingpole", "heat-resistantline", "versatilerod", "harvestingplatform", "sinewspindle", "tendonrod", InfusedShallowRods())
 end
 
 -- ^$InfusedShallowRods
@@ -46,7 +46,7 @@ end
 
 -- ^$ShallowNetsOnly
 function ShallowNetsOnly()
-    return ANY("basictrawlnet", "SiltfilteringTrawlnet", "largetrawlnet", "largetrawlnetresearched", "radianttrawlnet")
+    return ANY("basictrawlnet", "SiltfilteringTrawlnet", "largetrawlnet", "radianttrawlnet")
 end
 
 -- //------------------------------------------------//
@@ -54,7 +54,7 @@ end
 
 -- ^$OceanicRods
 function OceanicRods()
-    return ANY("Hydraulicrod", "Hydraulicrodresearched", "harvestingplatform", "fathomlesswinch", "tendonrod", "glaciallance", InfusedOceanicRods())
+    return ANY("Hydraulicrod", "harvestingplatform", "fathomlesswinch", "tendonrod", "glaciallance", InfusedOceanicRods())
 end
 
 -- ^$InfusedOceanicRods
@@ -77,7 +77,7 @@ end
 
 -- ^$AbyssalRods
 function AbyssalRods()
-    return ANY("bottomlesslines", "bottomlesslinesresearched", "fathomlesswinch", "samplingdevice", "visceracrane", InfusedAbyssalOrHadalRods())
+    return ANY("bottomlesslines", "fathomlesswinch", "samplingdevice", "visceracrane", InfusedAbyssalOrHadalRods())
 end
 
 -- ^$InfusedAbyssalOrHadalRods
@@ -95,7 +95,7 @@ end
 
 -- ^$HadalRods
 function HadalRods()
-    return ANY("bottomlesslines", "bottomlesslinesresearched", "fathomlesswinch", "visceracrane", InfusedAbyssalOrHadalRods())
+    return ANY("bottomlesslines", "fathomlesswinch", "visceracrane", InfusedAbyssalOrHadalRods())
 end
 
 -- ^$InfusedAbyssalOrHadalRods
@@ -113,7 +113,7 @@ end
 
 -- ^$MangroveRods
 function MangroveRods()
-    return ANY("anti-tangleline", "anti-tanglelineresearched", "versatilerod", "versatilerodresearched", "tendonrod", InfusedMangroveRods())
+    return ANY("anti-tangleline", "versatilerod", "tendonrod", InfusedMangroveRods())
 end
 
 -- ^$InfusedMangroveRods
@@ -136,7 +136,7 @@ end
 
 -- ^$VolcanicRods
 function VolcanicRods()
-    return ANY("heat-resistantline", "heat-resistantlineresearched", "versatilerod", "versatilerodresearched", InfusedVolcanicRods())
+    return ANY("heat-resistantline", "versatilerod", InfusedVolcanicRods())
 end
 
 -- ^$InfusedVolcanicRods
@@ -199,6 +199,92 @@ function AberrationsRandomized()
 end
 
 -- //------------------------------------------------//
+-- Fishing License
+
+-- ^$CanFishInGaleCliffs, ^$CanAccessGaleCliffs
+function CanFishInGaleCliffs()
+    if HAS("useFishingLicenses") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("galecliffsfishinglicense")
+end
+
+-- ^$CanFishInStellarBasin, ^$CanAccessStellarBasin
+function CanFishInStellarBasin()
+    if HAS("useFishingLicenses") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("stellarbasinfishinglicense")
+end
+
+-- ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand
+function CanFishInTwistedStrand()
+    if HAS("useFishingLicenses") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("twistedstrandfishinglicense")
+end
+
+-- ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine
+function CanFishInDevilsSpine()
+    if HAS("useFishingLicenses") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("devilsspinefishinglicense")
+end
+
+-- ^$CanFishInOpenOcean, ^$CanAccessOpenOcean
+function CanFishInOpenOcean()
+    if HAS("useFishingLicenses") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("openoceanfishinglicense")
+end
+
+-- //------------------------------------------------//
+-- Region Access
+
+-- ^$CanAccessGaleCliffs
+function CanAccessGaleCliffs()
+    if HAS("usePassageItems") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("thewindwardlitany")
+end
+
+-- ^$CanAccessStellarBasin
+function CanAccessStellarBasin()
+    if HAS("usePassageItems") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("theastraltestament")
+end
+
+-- ^$CanAccessTwistedStrand
+function CanAccessTwistedStrand()
+    if HAS("usePassageItems") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("themangrovecanticle")
+end
+
+-- ^$CanAccessDevilsSpine
+function CanAccessDevilsSpine()
+    if HAS("usePassageItems") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("thecindergospel")
+end
+
+-- ^$CanAccessOpenOcean
+function CanAccessOpenOcean()
+    if HAS("usePassageItems") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("thepelagicpsalm")
+end
+
+-- //------------------------------------------------//
 -- DLC
 
 --"visibility_rules":[
@@ -208,6 +294,22 @@ end
 -- $PaleReachDLC
 function PaleReachDLC()
     return HAS("palereachDLC")
+end
+
+-- ^$CanFishInPaleReach, ^$CanAccessPaleReach
+function CanFishInPaleReach()
+    if HAS("useFishingLicenses") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("palereachfishinglicense")
+end
+
+-- ^$CanAccessPaleReach
+function CanAccessPaleReach()
+    if HAS("usePassageItems") == ACCESS_NONE then
+        return ACCESS_NORMAL;
+    end
+    return HAS("therimeboundchronicle")
 end
 
 -- $IronRigDLC

@@ -1,6 +1,6 @@
 [
     {
-        "name": "Quest",
+        "name": "The Collector",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
@@ -10,11 +10,8 @@
         "children": [
             {
                 "name": "Ornate Key",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|ornatekey"
                 ],
                 "sections": [
                     {
@@ -23,21 +20,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Quest",
-                        "x": 691,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "rect"
+                        "map": "Pursuit Main",
+                        "x": 750,
+                        "y": 370
                     }
                 ]
             },
             {
                 "name": "Rusted Music Box",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|rustedmusicbox"
                 ],
                 "sections": [
                     {
@@ -46,21 +38,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Quest",
-                        "x": 691,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "rect"
+                        "map": "Pursuit Main",
+                        "x": 800,
+                        "y": 370
                     }
                 ]
             },
             {
                 "name": "Jewel Encrusted Band",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|jewelencrustedband"
                 ],
                 "sections": [
                     {
@@ -69,21 +56,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Quest",
-                        "x": 691,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "rect"
+                        "map": "Pursuit Main",
+                        "x": 850,
+                        "y": 370
                     }
                 ]
             },
             {
                 "name": "Shimmering Necklace",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|shimmeringnecklace"
                 ],
                 "sections": [
                     {
@@ -92,21 +74,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Quest",
-                        "x": 691,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "rect"
+                        "map": "Pursuit Main",
+                        "x": 900,
+                        "y": 370
                     }
                 ]
             },
             {
                 "name": "Antique Pocket Watch",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|antiquepocketwatch"
                 ],
                 "sections": [
                     {
@@ -115,11 +92,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Quest",
-                        "x": 691,
-                        "y": 377,
-                        "size": 10,
-                        "shape": "rect"
+                        "map": "Pursuit Main",
+                        "x": 950,
+                        "y": 370
                     }
                 ]
             }

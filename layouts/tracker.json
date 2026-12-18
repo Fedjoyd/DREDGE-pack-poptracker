@@ -28,6 +28,15 @@
                                 "type": "layout",
                                 "key": "shared_item_B_grid_vertical"
                             }
+                        },
+                        {
+                            "type": "group",
+                            "header": "License and Power",
+                            "dock": "top",
+                            "content": {
+                                "type": "layout",
+                                "key": "shared_item_C_grid_vertical"
+                            }
                         }
                     ]
                 },
@@ -76,6 +85,18 @@
                                 "h_alignment": "center",
                                 "v_alignment": "center",
                                 "key": "shared_item_B_grid_horizontal"
+                            }
+                        },
+                        {
+                            "type": "group",
+                            "header": "License and Power",
+                            "dock": "left",
+                            "margin": "0,0,3,0",
+                            "content": {
+                                "type": "layout",
+                                "h_alignment": "center",
+                                "v_alignment": "center",
+                                "key": "shared_item_C_grid_horizontal"
                             }
                         }
                     ]

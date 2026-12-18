@@ -24,19 +24,19 @@
                                 "ornatekey",
                                 "shimmeringnecklace",
                                 "rustedmusicbox",
-                                "packedexplosives",
-                                "icebreakerplowhalf1",
-                                "icebreakerbracing",
-                                "icebreakerplowhalf2",
-                                "icebreaker"
+                                "aurousanchor",
+                                "progressiveaberrationchance",
+                                "guaranteedaberrations",
+                                "dogtags",
+                                "iceaxe"
                             ],
                             [
-                                "encrustedtalisman",
-                                "mouthofthedeep",
-                                "radianttrawlnet",
-                                "sinewspindle",
-                                "tendonrod",
-                                "visceracrane",
+                                "mortarframe",
+                                "mortarbarrel",
+                                "bronzebeltbuckle",
+                                "stonetablet1",
+                                "stonetablet2",
+                                "stonetablet3",
                                 "mixedbait",
                                 "insta-crabbait",
                                 "aberratedbait",
@@ -44,6 +44,10 @@
                             ],
                             [
                                 "iceshaper",
+                                "icebreaker",
+                                "icebreakerplowhalf1",
+                                "icebreakerbracing",
+                                "icebreakerplowhalf2",
                                 "oarfish",
                                 "gulpereel",
                                 "goliathtigerfish",
@@ -77,49 +81,53 @@
                         "rows": [
                             [
                                 "antiquepocketwatch",
-                                "encrustedtalisman",
+                                "mortarframe",
                                 "iceshaper"
                             ],
                             [
                                 "jewelencrustedband",
-                                "mouthofthedeep",
-                                "oarfish"
+                                "mortarbarrel",
+                                "icebreaker"
                             ],
                             [
                                 "ornatekey",
-                                "radianttrawlnet",
-                                "gulpereel"
+                                "bronzebeltbuckle",
+                                "icebreakerplowhalf1"
                             ],
                             [
                                 "shimmeringnecklace",
-                                "sinewspindle",
-                                "goliathtigerfish"
+                                "stonetablet1",
+                                "icebreakerbracing"
                             ],
                             [
                                 "rustedmusicbox",
-                                "tendonrod",
+                                "stonetablet2",
+                                "icebreakerplowhalf2"
+                            ],
+                            [
+                                "aurousanchor",
+                                "stonetablet3",
+                                "oarfish"
+                            ],
+                            [
+                                "progressiveaberrationchance",
+                                "mixedbait",
+                                "gulpereel"
+                            ],
+                            [
+                                "guaranteedaberrations",
+                                "insta-crabbait",
+                                "goliathtigerfish"
+                            ],
+                            [
+                                "dogtags",
+                                "aberratedbait",
                                 "coelacanth"
                             ],
                             [
-                                "packedexplosives",
-                                "visceracrane",
+                                "iceaxe",
+                                "exoticbait",
                                 "sleepershark"
-                            ],
-                            [
-                                "icebreakerplowhalf1",
-                                "mixedbait"
-                            ],
-                            [
-                                "icebreakerbracing",
-                                "insta-crabbait"
-                            ],
-                            [
-                                "icebreakerplowhalf2",
-                                "aberratedbait"
-                            ],
-                            [
-                                "icebreaker",
-                                "exoticbait"
                             ]
                         ]
                     }

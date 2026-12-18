@@ -48,11 +48,27 @@
                     },
                     {
                         "name": "Dredge - Lumber 1",
-                        "ref": "The Marrows/Lumber 1(I-6)/"
+                        "ref": "The Marrows/Lumber 1(L-10)/"
                     },
                     {
                         "name": "Dredge - Lumber 2",
                         "ref": "The Marrows/Lumber 2(K-8)/"
+                    },
+                    {
+                        "name": "Dredge - Lumber 4",
+                        "ref": "The Marrows/Lumber 2(K-10)/"
+                    },
+                    {
+                        "name": "Dredge - Scrap 2",
+                        "ref": "The Marrows/Scrap 1(K-10)/"
+                    },
+                    {
+                        "name": "Dredge - Goblet",
+                        "ref": "The Marrows/Goblet(K-10)/"
+                    },
+                    {
+                        "name": "Dredge - Cloth 3",
+                        "ref": "The Marrows/Cloth 1(K-10)/"
                     },
                     {
                         "name": "Dredge - Ornate Key",
@@ -79,10 +95,6 @@
                         "ref": "The Marrows/Cloth 2(L-8)/"
                     },
                     {
-                        "name": "Dredge - Silver Trinket",
-                        "ref": "The Marrows/Silver Trinket(I-6)/"
-                    },
-                    {
                         "name": "Dredge - Scrap 1",
                         "ref": "The Marrows/Scrap 1(L-8)/"
                     },
@@ -91,16 +103,35 @@
                         "ref": "The Marrows/Lumber 3(K-8)/"
                     },
                     {
-                        "name": "Dredge - Scrap 2",
-                        "ref": "The Marrows/Scrap 2(I-6)/"
-                    },
-                    {
                         "name": "Dredge - Scrap 3",
                         "ref": "The Marrows/Scrap 3(J-9)/"
                     },
                     {
                         "name": "Dredge - Metal 1",
                         "ref": "The Marrows/Metal 1(J-8)/"
+                    },
+                    
+                    {
+                        "name": "Cod Shrine",
+                        "ref": "The Marrows/Cod Shrine(J-9)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "The Marrows/Message in a Bottle 1(K-9)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "The Marrows/Message in a Bottle 2(K-7)/"
+                    },
+
+                    {
+                        "name": "Shore Cache - 1",
+                        "ref": "The Marrows/Shore Cache 1(J-8)/"
+                    },
+                    {
+                        "name": "Shore Cache - 2",
+                        "ref": "The Marrows/Shore Cache 2(L-10)/"
                     },
 
                     {
@@ -268,7 +299,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessGaleCliffs"
                 ],
                 "sections": [
                     {
@@ -391,6 +422,29 @@
                     {
                         "name": "Dredge - Flag 1",
                         "ref": "Gale Cliffs/Flag 1(N-2)/"
+                    },
+                    
+                    {
+                        "name": "Crab Shrine",
+                        "ref": "Gale Cliffs/Crab Shrine(P-3)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Gale Cliffs/Message in a Bottle 1(N-3)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Gale Cliffs/Message in a Bottle 2(N-4)/"
+                    },
+                    
+                    {
+                        "name": "Shore Cache",
+                        "ref": "Gale Cliffs/Shore Cache 1(P-3)/"
+                    },
+                    {
+                        "name": "Old Mayors Camp",
+                        "ref": "Gale Cliffs/Old Mayors Camp(O-2)/"
                     },
 
                     {
@@ -534,7 +588,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessStellarBasin"
                 ],
                 "sections": [
                     {
@@ -645,6 +699,42 @@
                     {
                         "name": "Dredge - Flag 1",
                         "ref": "Stellar Basin/Flag 1(G-2)/"
+                    },
+                    
+                    {
+                        "name": "Shark Shrine",
+                        "ref": "Stellar Basin/Shark Shrine(H-2)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Stellar Basin/Message in a Bottle 1(E-5)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Stellar Basin/Message in a Bottle 2(G-4)/"
+                    },
+
+                    {
+                        "name": "Shore Cache - 1",
+                        "ref": "Stellar Basin/Shore Cache 1(G-4)/"
+                    },
+                    {
+                        "name": "Shore Cache - 2",
+                        "ref": "Stellar Basin/Shore Cache 2(I-4)/"
+                    },
+                    {
+                        "name": "Shore Cache - 3",
+                        "ref": "Stellar Basin/Shore Cache 3(D-3)/"
+                    },
+                    {
+                        "name": "Shore Cache - 4",
+                        "ref": "Stellar Basin/Shore Cache 4(C-3)/"
+                    },
+                    
+                    {
+                        "name": "Old Laboratory",
+                        "ref": "Stellar Basin/Old Laboratory(G-4)/"
                     },
 
                     {
@@ -820,7 +910,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessTwistedStrand"
                 ],
                 "sections": [
                     {
@@ -855,14 +945,6 @@
                     {
                         "name": "Dredge - Mortar 2",
                         "ref": "Twisted Strand/Mortar 2(G-13)/"
-                    },
-                    {
-                        "name": "Dredge - Dog Tag 1",
-                        "ref": "Twisted Strand/Dog Tag 1(H-13)/"
-                    },
-                    {
-                        "name": "Dredge - Lumber 1",
-                        "ref": "Twisted Strand/Lumber 1(H-14)/"
                     },
                     {
                         "name": "Dredge - Lumber 2",
@@ -911,6 +993,29 @@
                     {
                         "name": "Dredge - Ring 1",
                         "ref": "Twisted Strand/Ring 1(E-12)/"
+                    },
+                    
+                    {
+                        "name": "Aberration Shrine",
+                        "ref": "Twisted Strand/Aberration Shrine(D-13)/"
+                    },
+
+                    {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Twisted Strand/Message in a Bottle 1(F-13)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Twisted Strand/Message in a Bottle 2(F-13)/"
+                    },
+                    
+                    {
+                        "name": "Shore Cache - 1",
+                        "ref": "Twisted Strand/Shore Cache 1(E-14)/"
+                    },
+                    {
+                        "name": "Shore Cache - 2",
+                        "ref": "Twisted Strand/Shore Cache 2(D-12)/"
                     },
 
                     {
@@ -1026,7 +1131,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$CanAccessDevilsSpine"
                 ],
                 "sections": [
                     {
@@ -1172,6 +1277,28 @@
                     },
 
                     {
+                        "name": "Message in a Bottle - 1",
+                        "ref": "Devils Spine/Message in a Bottle 1(N-14)/"
+                    },
+                    {
+                        "name": "Message in a Bottle - 2",
+                        "ref": "Devils Spine/Message in a Bottle 2(P-12)/"
+                    },
+
+                    {
+                        "name": "Shrine - 1",
+                        "ref": "Devils Spine/Shrine 1(P-13)/"
+                    },
+                    {
+                        "name": "Shrine - 2",
+                        "ref": "Devils Spine/Shrine 2(P-14)/"
+                    },
+                    {
+                        "name": "Shrine - 3",
+                        "ref": "Devils Spine/Shrine 3(O-14)/"
+                    },
+
+                    {
                         "name": "Fish - Armored Searobin",
                         "ref": "Fish/Armored Searobin/"
                     },
@@ -1283,7 +1410,7 @@
                     "$PaleReachDLC"
                 ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach"
                 ],
                 "sections": [
                     {
@@ -1378,6 +1505,11 @@
                     {
                         "name": "Dredge - Teleport Anchor",
                         "ref": "Pale Reach/Teleport Anchor(G--7)/"
+                    },
+                    
+                    {
+                        "name": "Shrine",
+                        "ref": "Pale Reach/Shrine(K--4)/"
                     },
 
                     {
@@ -1530,45 +1662,6 @@
                         "y": 1300,
                         "size": 70,
                         "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Quest",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Quest - Ornate Key",
-                        "ref": "Quest/Ornate Key/"
-                    },
-                    {
-                        "name": "Quest - Rusted Music Box",
-                        "ref": "Quest/Rusted Music Box/"
-                    },
-                    {
-                        "name": "Quest - Jewel Encrusted Band",
-                        "ref": "Quest/Jewel Encrusted Band/"
-                    },
-                    {
-                        "name": "Quest - Shimmering Necklace",
-                        "ref": "Quest/Shimmering Necklace/"
-                    },
-                    {
-                        "name": "Quest - Antique Pocket Watch",
-                        "ref": "Quest/Antique Pocket Watch/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 708,
-                        "y": 585,
-                        "size": 30
                     }
                 ]
             },
@@ -2534,92 +2627,6 @@
                 ]
             },
             {
-                "name": "Research",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Flexible Fishing Pole Researched",
-                        "ref": "Research/Flexible Fishing Pole Researched/"
-                    },
-                    {
-                        "name": "Heat-Resistant Line Researched",
-                        "ref": "Research/Heat-Resistant Line Researched/"
-                    },
-                    {
-                        "name": "Anti-Tangle Line Researched",
-                        "ref": "Research/Anti-Tangle Line Researched/"
-                    },
-                    {
-                        "name": "Versatile Rod Researched",
-                        "ref": "Research/Versatile Rod Researched/"
-                    },
-                    {
-                        "name": "Hydraulic Rod Researched",
-                        "ref": "Research/Hydraulic Rod Researched/"
-                    },
-                    {
-                        "name": "Bottomless Lines Researched",
-                        "ref": "Research/Bottomless Lines Researched/"
-                    },
-                    {
-                        "name": "Improved Outboard Engine Researched",
-                        "ref": "Research/Improved Outboard Engine Researched/"
-                    },
-                    {
-                        "name": "Twin Prop Engine Researched",
-                        "ref": "Research/Twin Prop Engine Researched/"
-                    },
-                    {
-                        "name": "Refined Outboard Engine Researched",
-                        "ref": "Research/Refined Outboard Engine Researched/"
-                    },
-                    {
-                        "name": "Twin Jet Drive Engine Researched",
-                        "ref": "Research/Twin Jet Drive Engine Researched/"
-                    },
-                    {
-                        "name": "Efficient Crab Pot Researched",
-                        "ref": "Research/Efficient Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Hardy Crab Pot Researched",
-                        "ref": "Research/Hardy Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Large Crab Pot Researched",
-                        "ref": "Research/Large Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Complex Crab Pot Researched",
-                        "ref": "Research/Complex Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Massive Crab Pot Researched",
-                        "ref": "Research/Massive Crab Pot Researched/"
-                    },
-                    {
-                        "name": "Improved Trawl Net Researched",
-                        "ref": "Research/Improved Trawl Net Researched/"
-                    },
-                    {
-                        "name": "Large Trawl Net Researched",
-                        "ref": "Research/Large Trawl Net Researched/"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "NONE",
-                        "x": 10,
-                        "y": 10
-                    }
-                ]
-            },
-            {
                 "name": "Tool",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
@@ -2727,66 +2734,6 @@
                     {
                         "name": "Heavy-Duty Trawl Net",
                         "ref": "Tool/Heavy-Duty Trawl Net/"
-                    },
-                    {
-                        "name": "Sampling Device",
-                        "ref": "Tool/Sampling Device/"
-                    },
-                    {
-                        "name": "Simple Skimmer",
-                        "ref": "Tool/Simple Skimmer/"
-                    },
-                    {
-                        "name": "Weighted Line",
-                        "ref": "Tool/Weighted Line/"
-                    },
-                    {
-                        "name": "Barbed Ice Rod",
-                        "ref": "Tool/Barbed Ice Rod/"
-                    },
-                    {
-                        "name": "Glacial Lance",
-                        "ref": "Tool/Glacial Lance/"
-                    },
-                    {
-                        "name": "Infused Rod",
-                        "ref": "Tool/Infused Rod/"
-                    },
-                    {
-                        "name": "Infused Winch",
-                        "ref": "Tool/Infused Winch/"
-                    },
-                    {
-                        "name": "Infused Hoist",
-                        "ref": "Tool/Infused Hoist/"
-                    },
-                    {
-                        "name": "Infused Coiling Rod",
-                        "ref": "Tool/Infused Coiling Rod/"
-                    },
-                    {
-                        "name": "Infused Fireproof Rod",
-                        "ref": "Tool/Infused Fireproof Rod/"
-                    },
-                    {
-                        "name": "Sinew Spindle",
-                        "ref": "Tool/Sinew Spindle/"
-                    },
-                    {
-                        "name": "Viscera Crane",
-                        "ref": "Tool/Viscera Crane/"
-                    },
-                    {
-                        "name": "Tendon Rod",
-                        "ref": "Tool/Tendon Rod/"
-                    },
-                    {
-                        "name": "Encrusted Talisman",
-                        "ref": "Tool/Encrusted Talisman/"
-                    },
-                    {
-                        "name": "Basic Fishing Pole",
-                        "ref": "Tool/Basic Fishing Pole/"
                     }
                 ],
                 "map_locations": [
