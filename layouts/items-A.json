@@ -31,12 +31,12 @@
                                 "iceaxe"
                             ],
                             [
-                                "encrustedtalisman",
-                                "mouthofthedeep",
-                                "radianttrawlnet",
-                                "sinewspindle",
-                                "tendonrod",
-                                "visceracrane",
+                                "mortarframe",
+                                "mortarbarrel",
+                                "bronzebeltbuckle",
+                                "stonetablet1",
+                                "stonetablet2",
+                                "stonetablet3",
                                 "mixedbait",
                                 "insta-crabbait",
                                 "aberratedbait",
@@ -81,32 +81,32 @@
                         "rows": [
                             [
                                 "antiquepocketwatch",
-                                "encrustedtalisman",
+                                "mortarframe",
                                 "iceshaper"
                             ],
                             [
                                 "jewelencrustedband",
-                                "mouthofthedeep",
+                                "mortarbarrel",
                                 "icebreaker"
                             ],
                             [
                                 "ornatekey",
-                                "radianttrawlnet",
+                                "bronzebeltbuckle",
                                 "icebreakerplowhalf1"
                             ],
                             [
                                 "shimmeringnecklace",
-                                "sinewspindle",
+                                "stonetablet1",
                                 "icebreakerbracing"
                             ],
                             [
                                 "rustedmusicbox",
-                                "tendonrod",
+                                "stonetablet2",
                                 "icebreakerplowhalf2"
                             ],
                             [
                                 "aurousanchor",
-                                "visceracrane",
+                                "stonetablet3",
                                 "oarfish"
                             ],
                             [

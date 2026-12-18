@@ -89,6 +89,30 @@ function HAS(item, amount, amountInLogic)
     end
 end
 
+function HASCOUNTSTR(item, amountStr, amountInLogicStr)
+    local count = Tracker:ProviderCountForCode(item)
+
+    local amount = tonumber(amountStr)
+
+    -- print(item, count, amount, amountInLogic)
+    if amountInLogicStr then
+        local amountInLogic = tonumber(amountInLogicStr)
+
+        if count >= amountInLogic then
+            return ACCESS_NORMAL
+        elseif count >= amount then
+            return ACCESS_SEQUENCEBREAK
+        end
+        return ACCESS_NONE
+    end
+    
+    if count >= amount then
+        return ACCESS_NORMAL
+        --return ACCESS_SEQUENCEBREAK
+    end
+    return ACCESS_NONE
+end
+
 
 -- ANY function added here and used in access rules should try to return an Accessibility Level if it is used inside 
 -- the ANY() and ALL() functions

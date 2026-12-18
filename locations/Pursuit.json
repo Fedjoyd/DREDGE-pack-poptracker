@@ -119,7 +119,7 @@
             {
                 "name": "Figure in Blue",
                 "access_rules": [
-                    " "
+                    "^$CanAccessOpenOcean, ^$CanFishInGaleCliffs, ^$CanFishInDevilsSpine"
                 ],
                 "sections": [
                     {
@@ -137,7 +137,7 @@
             {
                 "name": "Figure in Gold",
                 "access_rules": [
-                    " "
+                    "^$CanAccessOpenOcean, ^$CanFishInStellarBasin"
                 ],
                 "sections": [
                     {
@@ -155,7 +155,7 @@
             {
                 "name": "Figure in Purple",
                 "access_rules": [
-                    " "
+                    "^$CanAccessOpenOcean, ^$CanFishInStellarBasin, ^$CanFishInTwistedStrand"
                 ],
                 "sections": [
                     {
@@ -173,7 +173,7 @@
             {
                 "name": "Figure in Red",
                 "access_rules": [
-                    " "
+                    "^$CanAccessOpenOcean, ^$CanFishInDevilsSpine"
                 ],
                 "sections": [
                     {
@@ -190,8 +190,11 @@
             },
             {
                 "name": "Figure in White",
+                "visibility_rules":[
+                    "$PaleReachDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach, ^$CanFishInPaleReach"
                 ],
                 "sections": [
                     {
@@ -209,7 +212,7 @@
             {
                 "name": "Research Assistant",
                 "access_rules": [
-                    " "
+                    "^$CanAccessStellarBasin"
                 ],
                 "sections": [
                     {
@@ -317,7 +320,7 @@
             {
                 "name": "Lost Dog",
                 "access_rules": [
-                    " "
+                    "^$CanAccessStellarBasin"
                 ],
                 "sections": [
                     {
@@ -335,7 +338,7 @@
             {
                 "name": "Lost at Sea",
                 "access_rules": [
-                    " "
+                    "^$HAS|bronzebeltbuckle"
                 ],
                 "sections": [
                     {
@@ -353,24 +356,28 @@
             {
                 "name": "Recording Rarities",
                 "access_rules": [
-                    " "
+                    "^$CanAccessGaleCliffs",
+                    "^$CanAccessStellarBasin",
+                    "^$CanAccessTwistedStrand",
+                    "^$CanAccessDevilsSpine",
+                    "^$CanAccessPaleReach"
                 ],
                 "sections": [
                     {
                         "name": "Oarfish",
-                        "access_rules": []
+                        "access_rules": [ "^$HAS|oarfish" ]
                     },
                     {
                         "name": "Gulper Eel",
-                        "access_rules": []
+                        "access_rules": [ "^$HAS|gulpereel" ]
                     },
                     {
                         "name": "Goliath Tigerfish",
-                        "access_rules": []
+                        "access_rules": [ "^$HAS|goliathtigerfish" ]
                     },
                     {
                         "name": "Coelacanth",
-                        "access_rules": []
+                        "access_rules": [ "^$HAS|coelacanth" ]
                     }
                 ],
                 "map_locations": [
@@ -384,15 +391,15 @@
             {
                 "name": "The Bitter End",
                 "access_rules": [
-                    " "
+                    "^$CanAccessTwistedStrand"
                 ],
                 "sections": [
                     {
-                        "access_rules": []
+                        "access_rules": [ "^$ALL|mortarframe|mortarbarrel" ]
                     },
                     {
                         "name": "Dog Tags",
-                        "access_rules": []
+                        "access_rules": [ "^$HAS|dogtags_stage3" ]
                     }
                 ],
                 "map_locations": [
@@ -406,7 +413,7 @@
             {
                 "name": "Flames of The Deep",
                 "access_rules": [
-                    " "
+                    "^$CanAccessDevilsSpine"
                 ],
                 "sections": [
                     {
@@ -424,7 +431,7 @@
             {
                 "name": "Stone Tablets",
                 "access_rules": [
-                    " "
+                    "^$CanAccessDevilsSpine, ^$ALL|stonetablet1|stonetablet2|stonetablet3"
                 ],
                 "sections": [
                     {
@@ -441,8 +448,11 @@
             },
             {
                 "name": "The Pale Reach - Central Camp",
+                "visibility_rules":[
+                    "$PaleReachDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach"
                 ],
                 "sections": [
                     {
@@ -468,8 +478,11 @@
             },
             {
                 "name": "The Pale Reach - Eastern Terminus",
+                "visibility_rules":[
+                    "$PaleReachDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach"
                 ],
                 "sections": [
                     {
@@ -495,8 +508,11 @@
             },
             {
                 "name": "The Pale Reach - Western Bearing",
+                "visibility_rules":[
+                    "$PaleReachDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach"
                 ],
                 "sections": [
                     {
@@ -522,8 +538,11 @@
             },
             {
                 "name": "Under The Ice",
+                "visibility_rules":[
+                    "$PaleReachDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach, ^$HASCOUNTSTR|iceaxe|1|4"
                 ],
                 "sections": [
                     {
@@ -540,7 +559,7 @@
                     },
                     {
                         "name": "Southern Locus",
-                        "access_rules": []
+                        "access_rules": [ "^$HasIceBreaker" ]
                     }
                 ],
                 "map_locations": [
@@ -553,8 +572,11 @@
             },
             {
                 "name": "Ice Shaper",
+                "visibility_rules":[
+                    "$PaleReachDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessPaleReach, ^$HAS|iceshaper"
                 ],
                 "sections": [
                     {
@@ -571,8 +593,11 @@
             },
             {
                 "name": "Getting Power",
+                "visibility_rules":[
+                    "$IronRigDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessOpenOcean"
                 ],
                 "sections": [
                     {
@@ -598,8 +623,11 @@
             },
             {
                 "name": "Drilling in the Deep - Factory",
+                "visibility_rules":[
+                    "$IronRigDLC"
+                ],
                 "access_rules": [
-                    " "
+                    "^$CanAccessOpenOcean"
                 ],
                 "sections": [
                     {
