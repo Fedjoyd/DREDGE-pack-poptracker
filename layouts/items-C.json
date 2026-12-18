@@ -35,10 +35,12 @@
                                 "therimeboundchronicle"
                             ],
                             [
+                                "aberratedbait",
                                 "haste",
                                 "manifest",
                                 "banish",
-                                "atrophy"
+                                "atrophy",
+                                "aberratedbait"
                             ]
                         ]
                     }
@@ -67,7 +69,8 @@
                         "rows": [
                             [
                                 "galecliffsfishinglicense",
-                                "thewindwardlitany"
+                                "thewindwardlitany",
+                                "aberratedbait"
                             ],
                             [
                                 "stellarbasinfishinglicense",
@@ -91,7 +94,8 @@
                             ],
                             [
                                 "palereachfishinglicense",
-                                "therimeboundchronicle"
+                                "therimeboundchronicle",
+                                "aberratedbait"
                             ]
                         ]
                     }

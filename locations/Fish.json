@@ -1498,7 +1498,7 @@
                 "name": "Coelacanth",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$AbyssalRods, ^$HasPackedExplosives, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
+                    "^$AbyssalRods, ^$HAS|packedexplosives, ^$CanFishInDevilsSpine, ^$CanAccessDevilsSpine"
                 ],
                 "sections": [
                     {
@@ -2669,7 +2669,7 @@
                 "name": "Goliath Tigerfish",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$MangroveRods, ^$HasPackedExplosives, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
+                    "^$MangroveRods, ^$HAS|packedexplosives, ^$CanFishInTwistedStrand, ^$CanAccessTwistedStrand"
                 ],
                 "sections": [
                     {

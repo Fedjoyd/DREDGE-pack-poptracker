@@ -1,12 +1,24 @@
 {
     "name": "DREDGE Archipelago",
     "game_name": "DREDGE",
-    "package_version": "1.2.5",
+    "package_version": "1.2.6",
     "package_uid": "dredge_ap",
     "author": "Fedjoyd, Galass94",
     "variants": {
         "Map Tracker": {
             "display_name": "Map Tracker",
+            "flags": [
+                "ap"
+            ]
+        },
+        "Map Tracker BH": {
+            "display_name": "Map Tracker (horizontal)",
+            "flags": [
+                "ap"
+            ]
+        },
+        "Map Tracker BV": {
+            "display_name": "Map Tracker (vertical)",
             "flags": [
                 "ap"
             ]

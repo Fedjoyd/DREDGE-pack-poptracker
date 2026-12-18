@@ -1,0 +1,42 @@
+{
+    "tracker_broadcast": {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "layout",
+                        "key": "shared_item_A_grid_horizontal"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "layout",
+                        "key": "shared_item_B_grid_horizontal"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "layout",
+                        "key": "shared_item_C_grid_horizontal"
+                    }
+                ]
+            }
+        ]
+    }
+}
