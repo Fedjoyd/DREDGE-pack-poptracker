@@ -37,10 +37,10 @@
                                 "stonetablet1",
                                 "stonetablet2",
                                 "stonetablet3",
-                                "mixedbait",
-                                "insta-crabbait",
+                                "dredgecrane",
+                                "packedexplosives",
                                 "aberratedbait",
-                                "exoticbait"
+                                "aberratedbait"
                             ],
                             [
                                 "iceshaper",
@@ -111,12 +111,12 @@
                             ],
                             [
                                 "progressiveaberrationchance",
-                                "mixedbait",
+                                "dredgecrane",
                                 "gulpereel"
                             ],
                             [
                                 "guaranteedaberrations",
-                                "insta-crabbait",
+                                "packedexplosives",
                                 "goliathtigerfish"
                             ],
                             [
@@ -126,7 +126,7 @@
                             ],
                             [
                                 "iceaxe",
-                                "exoticbait",
+                                "aberratedbait",
                                 "sleepershark"
                             ]
                         ]

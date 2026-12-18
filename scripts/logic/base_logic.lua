@@ -180,10 +180,8 @@ end
 -- //------------------------------------------------//
 -- MISC
 
--- ^$HasPackedExplosives
-function HasPackedExplosives()
-    return HAS("packedexplosives")
-end
+-- ^$HAS|dredgecrane
+-- ^$HAS|packedexplosives
 
 -- ^$HasIceBreaker
 function HasIceBreaker()

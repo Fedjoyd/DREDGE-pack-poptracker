@@ -12,7 +12,7 @@
                 "name": "Tablet 1(N-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasPackedExplosives"
+                    "^$HAS|dredgecrane, ^$HAS|packedexplosives"
                 ],
                 "sections": [
                     {
@@ -31,7 +31,7 @@
                 "name": "Tablet 2(Q-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -50,7 +50,7 @@
                 "name": "Tablet 3(P-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -69,7 +69,7 @@
                 "name": "Lumber 1(O-15)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -88,7 +88,7 @@
                 "name": "Cloth 1(N-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -107,7 +107,7 @@
                 "name": "Lumber 2(P-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -126,7 +126,7 @@
                 "name": "Silver Plate 1(Q-12)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -145,7 +145,7 @@
                 "name": "Lumber 3(O-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -164,7 +164,7 @@
                 "name": "Scrap 1(O-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -183,7 +183,7 @@
                 "name": "Cloth 2(Q-12)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -202,7 +202,7 @@
                 "name": "Scrap 2(P-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -221,7 +221,7 @@
                 "name": "Silver Plate 2(O-15)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -240,7 +240,7 @@
                 "name": "Scrap 2(O-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -259,7 +259,7 @@
                 "name": "Cloth 3(P-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -278,7 +278,7 @@
                 "name": "Broken Spectacles(O-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -297,7 +297,7 @@
                 "name": "Goblet 1(Q-12)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "[^$HasPackedExplosives]"
+                    "^$HAS|dredgecrane, [^$HAS|packedexplosives]"
                 ],
                 "sections": [
                     {
@@ -316,7 +316,7 @@
                 "name": "Metal 1(O-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -335,7 +335,7 @@
                 "name": "Doubloon(P-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -354,7 +354,7 @@
                 "name": "Ring 1(P-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -373,7 +373,7 @@
                 "name": "Sextant(O-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -392,7 +392,7 @@
                 "name": "Ring 2(P-15)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -411,7 +411,7 @@
                 "name": "Earring 1(N-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -430,7 +430,7 @@
                 "name": "Goblet 2(P-12",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -449,7 +449,7 @@
                 "name": "Earring 2(Q-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -468,7 +468,7 @@
                 "name": "Ring 3(P-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -487,7 +487,7 @@
                 "name": "Earring 3(P-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -506,7 +506,7 @@
                 "name": "Flag 1(P-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {

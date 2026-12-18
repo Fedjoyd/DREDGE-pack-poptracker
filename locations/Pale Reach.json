@@ -15,7 +15,7 @@
                 "name": "Icebreaker 1(I--4)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -34,7 +34,7 @@
                 "name": "Icebreaker 2(J--6)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -53,7 +53,7 @@
                 "name": "Icebreaker 3(F--4)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -72,7 +72,7 @@
                 "name": "Ice Axe 1(G--7)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -91,7 +91,7 @@
                 "name": "Ice Axe 2(K--4)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -110,7 +110,7 @@
                 "name": "Ice Axe 3(F--5)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -129,7 +129,7 @@
                 "name": "Ice Axe 4(J--4)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -148,7 +148,7 @@
                 "name": "Ice Shaper(H--3)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -167,7 +167,7 @@
                 "name": "Lumber 1(H--1)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -186,7 +186,7 @@
                 "name": "Lumber 2(G--4)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -205,7 +205,7 @@
                 "name": "Lumber 3(I--5)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -224,7 +224,7 @@
                 "name": "Scrap 1(K--6)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -243,7 +243,7 @@
                 "name": "Scrap 2(F--3)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -262,7 +262,7 @@
                 "name": "Scrap 3(F--6)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -281,7 +281,7 @@
                 "name": "Cloth 1(I--6)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -300,7 +300,7 @@
                 "name": "Cloth 2(J--4)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -319,7 +319,7 @@
                 "name": "Metal 1(H--3)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasIceBreaker"
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {
@@ -338,7 +338,7 @@
                 "name": "Ring(J--6)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -376,7 +376,7 @@
                 "name": "Teleport Anchor(G--7)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane, ^$HasIceBreaker"
                 ],
                 "sections": [
                     {

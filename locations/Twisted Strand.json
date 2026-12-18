@@ -12,7 +12,7 @@
                 "name": "Mortar 1(E-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -31,7 +31,7 @@
                 "name": "Mortar 2(G-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -50,7 +50,7 @@
                 "name": "Lumber 2(E-15)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -69,7 +69,7 @@
                 "name": "Lumber 3(D-12)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -88,7 +88,7 @@
                 "name": "Lumber 4(F-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -107,7 +107,7 @@
                 "name": "Scrap 1(F-15)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -126,7 +126,7 @@
                 "name": "Scrap 2(E-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -145,7 +145,7 @@
                 "name": "Scrap 3(G-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -164,7 +164,7 @@
                 "name": "Cloth 1(D-12)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -183,7 +183,7 @@
                 "name": "Cloth 2(G-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -202,7 +202,7 @@
                 "name": "Metal 1(E-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasPackedExplosives"
+                    "^$HAS|dredgecrane, ^$HAS|packedexplosives"
                 ],
                 "sections": [
                     {
@@ -221,7 +221,7 @@
                 "name": "Earring(F-14)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -240,7 +240,7 @@
                 "name": "Broken Monocle(F-13)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
@@ -259,7 +259,7 @@
                 "name": "Ring 1(E-12)",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    "^$HasPackedExplosives"
+                    "^$HAS|dredgecrane, ^$HAS|packedexplosives"
                 ],
                 "sections": [
                     {

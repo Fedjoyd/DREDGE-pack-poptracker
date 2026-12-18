@@ -230,7 +230,7 @@
             {
                 "name": "A Place to Rest",
                 "access_rules": [
-                    " "
+                    "^$HAS|dredgecrane"
                 ],
                 "sections": [
                     {
